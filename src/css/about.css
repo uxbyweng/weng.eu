@@ -56,6 +56,16 @@
     }
 }
 
+/* Über mich: Porträt wie auf der Startseite (quadratisch, mobil 250 px, ab 900 px 320 px, oben bündig).
+   Einfache Sprache bleibt beim großen Hochformat 4 : 5. */
+.about-hero--square .about-hero__figure {
+    max-width: 250px;
+
+    img {
+        aspect-ratio: 1;
+    }
+}
+
 @media (min-width: 900px) {
     .about-hero__inner {
         grid-template-columns: minmax(0, 1fr) minmax(320px, 460px);
@@ -67,6 +77,19 @@
 
     .about-hero__figure {
         margin: 0;
+    }
+
+    .about-hero--square {
+        .about-hero__inner {
+            grid-template-columns: minmax(0, 1fr) minmax(260px, 320px);
+        }
+
+        /* Oberkante auf derselben Höhe wie auf der Startseite: dort Hero-Abstand oben clamp(40px, 6vw, 88px) (home.css),
+           hier Brotkrume (43 px) + eigener Abstand clamp(24px, 3vw, 36px). Die Differenz gleicht margin-top aus. */
+        .about-hero__figure {
+            max-width: 320px;
+            margin-top: calc(clamp(40px, 6vw, 88px) - clamp(24px, 3vw, 36px) - 43px);
+        }
     }
 }
 

@@ -24,11 +24,19 @@ $services = [
     <main id="main">
         <?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/breadcrumb.php'; ?>
 
-        <section class="page-head page-head--services" aria-labelledby="services-title">
-            <div class="wrap">
-                <p class="eyebrow"><?= e(t('services.eyebrow')) ?></p>
-                <h1 id="services-title"><?= e(t('services.title')) ?></h1>
-                <p class="lead"><?= e(t('services.lead')) ?></p>
+        <?php // Bühne wie „Über mich“ (Klassen about-hero*, CSS in src/css/about.css): Bild in Größe und Höhe wie auf der Startseite ?>
+        <section class="about-hero about-hero--square page-head--services" aria-labelledby="services-title">
+            <div class="wrap about-hero__inner">
+                <div class="about-hero__head">
+                    <p class="eyebrow"><?= e(t('services.eyebrow')) ?></p>
+                    <h1 id="services-title"><?= e(t('services.title')) ?></h1>
+                </div>
+                <figure class="about-hero__figure">
+                    <?= img_picture('service/design-system-typografie-park-klinik', t('services.hero.alt'), ['sizes' => '(max-width: 899px) 250px, 320px', 'lazy' => false, 'priority' => 'high']) ?>
+                </figure>
+                <div class="about-hero__text">
+                    <p class="lead"><?= e(t('services.lead')) ?></p>
+                </div>
             </div>
         </section>
 

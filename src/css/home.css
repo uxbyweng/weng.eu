@@ -58,7 +58,7 @@
 
     .hero__figure {
         max-width: 320px;
-        align-self: center;
+        align-self: start; /* oben bündig, gleiche Höhe wie das Porträt auf „Über mich“ (about.css) */
         margin: 0;
     }
 }

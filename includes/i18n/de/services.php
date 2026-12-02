@@ -6,6 +6,7 @@ return [
   'services.eyebrow'    => 'Leistungen',
   'services.title'      => 'Gestaltung, Code und Qualität',
   'services.lead'       => 'Drei Schwerpunkte, die bei mir zusammengehören – weil eine Website nur so gut ist wie ihr schwächster Teil.',
+  'services.hero.alt'   => 'Gedrucktes Typografie-Blatt aus einem Design-System: die Schriften Fira Sans und Cormorant Garamond mit Schriftschnitten und Größenangaben',
   'services.list.label' => 'Schwerpunkte',
   'services.includes'   => 'Was dazugehört',
   'services.example'    => 'Beispiel:',

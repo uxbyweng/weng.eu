@@ -44,6 +44,8 @@ interface Rule extends Options {
 /** Die erste passende Regel gilt. */
 const RULES: Rule[] = [
     { match: /^home\/weng_at_work$/, widths: [480, 700], fallback: false },
+    { match: /^home\/weng_square_480$/, widths: [320], fallback: false },
+    { match: /^service\//, widths: [320], fallback: false },
     { match: /^home\/weng_profile_square$/, widths: [320, 480, 640], fallback: false },
     { match: /^home\/weng_profile$/, widths: [520], fallback: false },
     { match: /^contact\//, widths: [250] },
@@ -57,6 +59,8 @@ const RULES: Rule[] = [
     { match: /^projects\/effectiveinenglish\/screen_/, widths: [600, 700, 900], jpg: true },
     { match: /^projects\/mimivenezia\/screen_/, widths: [600, 700, 900], jpg: true },
     { match: /^projects\/pangolin-doxx\//, widths: [600, 700, 900], jpg: true },
+    // Fallback immer JPG: Die Seite verweist für og:image auf .jpg, egal ob die Quelle (Dummy) PNG oder später JPG ist
+    { match: /^projects\/architekturbuero\//, widths: [600, 700, 900], jpg: true },
     { match: /^projects\/berlin-street-view\/berlin-street-view-mobile/, max: 600 },
     { match: /^projects\//, widths: [600, 700, 900] },
 ];

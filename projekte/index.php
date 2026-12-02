@@ -49,6 +49,15 @@ $projects = [
         'link' => $link('/projekte/strato/', 'project.read', 'projects.strato.name'),
     ],
     [
+        // Entwurf, bis zur Freigabe verborgen (HIDDEN_PAGES in includes/config.php). Texte: includes/i18n/<de|en>/case-arch.php
+        'img' => project_picture('architekturbuero/architekturbuero-01-hauptscreen', t('arch.shot.alt')),
+        'meta' => e(t('arch.card.meta')),
+        'name' => t('arch.client'),
+        'text' => e(t('arch.short')),
+        'href' => '/projekte/architekturbuero/',
+        'link' => $link('/projekte/architekturbuero/', 'projects.view', 'arch.client'),
+    ],
+    [
         'img' => project_picture('berlin-street-view/teaser-berlin-street-view', t('project.bsv.alt')),
         'meta' => e(t('projects.bsv.meta')),
         'name' => t('project.bsv.name'),
@@ -125,6 +134,11 @@ $archive = [
         'link' => $link('/projekte/toma-multivision/', 'projects.view', 'projects.toma.name'),
     ],
 ];
+
+// Verborgene Entwürfe (HIDDEN_PAGES in includes/config.php) nicht anzeigen
+$visible = fn(array $p): bool => !is_hidden_page($p['href']);
+$projects = array_filter($projects, $visible);
+$archive = array_filter($archive, $visible);
 ?>
 
 <body>
@@ -133,7 +147,7 @@ $archive = [
     <main id="main">
         <?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/breadcrumb.php'; ?>
 
-        <section class="page-head" aria-labelledby="projects-title">
+        <section class="page-head page-head--stage" aria-labelledby="projects-title">
             <div class="wrap">
                 <p class="eyebrow"><?= e(t('projects.eyebrow')) ?></p>
                 <h1 id="projects-title"><?= e(t('projects.title')) ?></h1>

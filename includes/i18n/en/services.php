@@ -6,6 +6,7 @@ return [
   'services.eyebrow'    => 'Services',
   'services.title'      => 'Design, code and quality',
   'services.lead'       => 'Three focus areas that belong together for me – because a website is only as good as its weakest part.',
+  'services.hero.alt'   => 'Printed typography sheet from a design system: the typefaces Fira Sans and Cormorant Garamond with font weights and sizes',
   'services.list.label' => 'Focus areas',
   'services.includes'   => 'What it includes',
   'services.example'    => 'Example:',

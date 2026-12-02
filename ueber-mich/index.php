@@ -24,14 +24,14 @@ $tools = [
         <?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/breadcrumb.php'; ?>
 
         <!-- Hero: Text + Porträt -->
-        <section class="about-hero" aria-labelledby="about-title">
+        <section class="about-hero about-hero--square" aria-labelledby="about-title">
             <div class="wrap about-hero__inner">
                 <div class="about-hero__head">
                     <p class="eyebrow"><?= e(t('about.eyebrow')) ?></p>
                     <h1 id="about-title"><?= e(t('about.title')) ?></h1>
                 </div>
                 <figure class="about-hero__figure">
-                    <?= img_picture('home/weng_profile', t('about.portrait.alt'), ['sizes' => '(max-width: 460px) 100vw, 460px', 'lazy' => false, 'priority' => 'high']) ?>
+                    <?= img_picture('home/weng_profile_square', t('about.portrait.alt'), ['sizes' => '(max-width: 899px) 250px, 320px', 'lazy' => false, 'priority' => 'high']) ?>
                 </figure>
                 <div class="about-hero__text">
                     <p class="lead"><?= e(t('about.lead1')) ?></p>

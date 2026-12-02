@@ -63,6 +63,11 @@ main {
         max-width: 17em;
         font-size: var(--text-h1-case);
     }
+
+    /* Abstand oben wie die Bühne von „Über mich“ und „Leistungen“ (.about-hero in about.css), z. B. Projektübersicht */
+    &.page-head--stage {
+        padding-top: clamp(24px, 3vw, 36px);
+    }
 }
 
 /* Auto-Fit-Raster für Karten */

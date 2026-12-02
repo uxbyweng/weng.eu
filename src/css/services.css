@@ -4,6 +4,11 @@
     max-width: 14em;
 }
 
+/* Bühne nutzt den Aufbau von „Über mich“ (about.css), Abstand nach unten wie bisher (.page-head) */
+.page-head--services.about-hero {
+    padding-bottom: clamp(32px, 5vw, 64px);
+}
+
 /* ---- Schwerpunkte ---- */
 .offers {
     padding-bottom: var(--section-space);

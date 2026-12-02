@@ -48,6 +48,20 @@ function lang_url(string $lang): string {
   return ($lang === 'en' ? '/en' : '') . $path;
 }
 
+/**
+ * Verborgene Seiten (Entwürfe bis zur Freigabe): über ihre Adresse erreichbar, aber noindex, nofollow (meta_tags() in helpers.php)
+ * und nicht in der Projektübersicht (projekte/index.php). Pfad wie current_path(): ohne /en, ohne Schrägstrich am Ende.
+ * Sichtbar schalten = Eintrag löschen; danach die Seite (DE + EN) in sitemap.xml eintragen.
+ */
+const HIDDEN_PAGES = [
+  '/projekte/architekturbuero',
+];
+
+function is_hidden_page(string $path): bool {
+  $path = rtrim($path, '/');
+  return in_array($path === '' ? '/' : $path, HIDDEN_PAGES, true);
+}
+
 /** Kontakt-Daten, die an mehreren Stellen vorkommen (eine E-Mail überall). */
 const SITE_EMAIL = 'karsten@weng.eu';
 const SITE_LINKEDIN = 'https://www.linkedin.com/in/kweng/';

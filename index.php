@@ -51,7 +51,7 @@ $clients = [
                     </div>
                 </div>
                 <figure class="hero__figure portrait">
-                    <?= img_picture('home/weng_profile_square', t('home.hero.portrait_alt'), ['sizes' => '(max-width: 859px) 250px, 320px', 'lazy' => false, 'priority' => 'high']) ?>
+                    <?= img_picture('home/weng_square_480', t('home.hero.portrait_alt'), ['sizes' => '(max-width: 859px) 250px, 320px', 'lazy' => false, 'priority' => 'high']) ?>
                 </figure>
             </div>
         </section>

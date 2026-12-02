@@ -230,6 +230,7 @@ function meta_tags(array $meta): string {
   ];
   $cleanMeta = array_filter($meta, fn($v) => !is_null($v) && !(is_string($v) && trim($v) === ''));
   $m = array_merge($defaults, $cleanMeta);
+  if (is_hidden_page(current_path())) $m['robots'] = 'noindex, nofollow'; // Entwurf bis zur Freigabe (HIDDEN_PAGES in config.php)
 
   $ogImg    = abs_url($m['og_image']);
   $url      = page_url();
