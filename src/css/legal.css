@@ -23,6 +23,13 @@
         margin: 10px 0 0;
     }
 
+    /* Lange Komposita („Barrierefreiheitsstärkungsgesetz“) trennen, statt bei 320 px die Seite zu verbreitern (WCAG 1.4.10) */
+    p,
+    li {
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+
     /* Lange Adressen (z. B. Aufsichtsbehörde) dürfen umbrechen */
     a {
         overflow-wrap: anywhere;

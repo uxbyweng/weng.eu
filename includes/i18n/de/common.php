@@ -24,8 +24,7 @@ return [
   'lang.label'         => 'Sprache',
   'lang.de'            => 'Deutsch',
   'lang.en'            => 'Englisch',
-  'theme.activate'     => 'Dunkelmodus aktivieren',
-  'theme.deactivate'   => 'Dunkelmodus deaktivieren',
+  'theme.label'        => 'Dunkelmodus',
 
   'slider.prev'        => 'Vorheriges Bild',
   'slider.next'        => 'Nächstes Bild',

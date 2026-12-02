@@ -63,10 +63,11 @@ $examples = [
                 <h2 id="easy-work"><?= e(t('easy.work.title')) ?></h2>
                 <div class="easy-text"><?= render_text_blocks('easy.work', $replace) ?></div>
 
-                <aside class="easy-box" aria-labelledby="easy-barrier">
+                <?php /* div statt aside: der Kasten gehört zum Abschnitt und ist keine eigenständige Ergänzung (complementary-Landmark in main) */ ?>
+                <div class="easy-box">
                     <h3 id="easy-barrier"><?= e(t('easy.barrier.title')) ?></h3>
                     <div class="easy-text"><?= render_text_blocks('easy.barrier', $replace) ?></div>
-                </aside>
+                </div>
             </div>
         </section>
 

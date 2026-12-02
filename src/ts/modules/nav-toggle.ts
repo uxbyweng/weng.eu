@@ -25,8 +25,15 @@ export function initNavToggle(): void {
 
     const desktop = window.matchMedia(DESKTOP_QUERY);
 
+    // Alles außerhalb des Kopfbereichs (Sprunglink, main, Kontaktband, Footer). Das offene Menü verdeckt es vollständig;
+    // ohne inert wanderte der Tab-Fokus nach dem letzten Menüpunkt unsichtbar dahinter (WCAG 2.4.3, 2.4.11).
+    const outside = Array.from(document.body.children).filter(
+        (el): el is HTMLElement => el instanceof HTMLElement && el.tagName !== "SCRIPT" && !el.contains(button),
+    );
+
     const setOpen = (open: boolean): void => {
         nav.classList.toggle("is-open", open);
+        for (const el of outside) el.inert = open;
         document.documentElement.classList.toggle("menu-open", open); // CSS: html.menu-open sperrt das Scrollen der Seite dahinter
         button.setAttribute("aria-expanded", String(open));
         button.setAttribute("aria-label", (open ? button.dataset.labelClose : button.dataset.labelOpen) ?? "");

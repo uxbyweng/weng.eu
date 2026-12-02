@@ -6,7 +6,11 @@ function isTheme(value: string | null): value is Theme {
     return value === "light" || value === "dark";
 }
 
-/** Dunkelmodus-Schalter (Buttons mit [data-theme-toggle]: Service-Leiste und mobiles Menü). Das Icon wechselt per CSS anhand von data-theme. */
+/**
+ * Dunkelmodus-Schalter (Buttons mit [data-theme-toggle]: Service-Leiste und mobiles Menü). Das Icon wechselt per CSS anhand von data-theme.
+ * Fester Name („Dunkelmodus“), den Zustand trägt nur aria-pressed. Ein wechselnder Name dazu ergäbe Doppelansagen wie
+ * „Dunkelmodus deaktivieren, Umschalter, gedrückt“.
+ */
 export function initThemeToggle(): void {
     const html = document.documentElement;
     const buttons = document.querySelectorAll<HTMLButtonElement>("[data-theme-toggle]");
@@ -17,7 +21,6 @@ export function initThemeToggle(): void {
         html.setAttribute("data-theme", theme);
         for (const button of buttons) {
             button.setAttribute("aria-pressed", String(isDark));
-            button.setAttribute("aria-label", (isDark ? button.dataset.labelDeactivate : button.dataset.labelActivate) ?? "");
         }
     }
 

@@ -32,29 +32,41 @@ $replace = [
         <section class="legal-page" aria-labelledby="a11y-title">
             <div class="wrap">
                 <div class="legal">
+                    <?php /* Aufbau nach § 7 BITV 2.0 bzw. Mustererklärung der EU (Durchführungsbeschluss (EU) 2018/1523):
+                       Stand der Vereinbarkeit, nicht barrierefreie Inhalte, Erstellung der Erklärung, Feedback; dazu der Hinweis, dass sie freiwillig ist. */ ?>
                     <h2><?= e(t('a11y.status.title')) ?></h2>
                     <p><?= e(t('a11y.status.1')) ?></p>
+                    <p><?= e(t('a11y.status.2')) ?></p>
 
-                    <h2><?= e(t('a11y.done.title')) ?></h2>
+                    <h2><?= e(t('a11y.limits.title')) ?></h2>
                     <ul>
-                        <?php foreach ([1, 2, 3, 4, 5] as $n): ?>
-                            <li><?= e(t("a11y.done.$n")) ?></li>
+                        <?php foreach ([1, 2, 3] as $n): ?>
+                            <li><?= e(t("a11y.limits.$n")) ?></li>
                         <?php endforeach; ?>
                     </ul>
 
-                    <h2><?= e(t('a11y.unchecked.title')) ?></h2>
+                    <h2><?= e(t('a11y.method.title')) ?></h2>
+                    <p><?= e(t('a11y.method.intro')) ?></p>
                     <ul>
-                        <?php foreach ([1, 2, 3] as $n): ?>
-                            <li><?= e(t("a11y.unchecked.$n")) ?></li>
+                        <?php foreach ([1, 2, 3, 4] as $n): ?>
+                            <li><?= e(t("a11y.method.$n")) ?></li>
+                        <?php endforeach; ?>
+                    </ul>
+
+                    <h2><?= e(t('a11y.done.title')) ?></h2>
+                    <ul>
+                        <?php foreach ([1, 2, 3, 4, 5, 6] as $n): ?>
+                            <li><?= e(t("a11y.done.$n")) ?></li>
                         <?php endforeach; ?>
                     </ul>
 
                     <h2><?= e(t('a11y.feedback.title')) ?></h2>
                     <p><?= strtr(e(t('a11y.feedback.text')), $replace) ?></p>
 
+                    <h2><?= e(t('a11y.legal.title')) ?></h2>
                     <p><?= e(t('a11y.voluntary')) ?></p>
                     <?php // Festes Datum: bei jeder inhaltlichen Änderung der Erklärung aktualisieren ?>
-                    <p class="legal__date"><?= e(t('a11y.date')) ?> <time datetime="2026-11"><?= e(t('a11y.date.value')) ?></time></p>
+                    <p class="legal__date"><?= e(t('a11y.date')) ?> <time datetime="2026-12-02"><?= e(t('a11y.date.value')) ?></time></p>
                 </div>
             </div>
         </section>

@@ -24,8 +24,7 @@ return [
   'lang.label'         => 'Language',
   'lang.de'            => 'German',
   'lang.en'            => 'English',
-  'theme.activate'     => 'Activate dark mode',
-  'theme.deactivate'   => 'Deactivate dark mode',
+  'theme.label'        => 'Dark mode',
 
   'slider.prev'        => 'Previous image',
   'slider.next'        => 'Next image',

@@ -140,7 +140,8 @@ function case_steps(string $title, array $steps): void {
  * @param array<int, array{base:string, alt:string, caption:string, bare?:bool}> $slides
  */
 function case_slider(string $label, string $dir, array $slides): void {
-  echo '<section class="section slider-section" id="case-slider" aria-label="' . e($label) . '"><div class="wrap"><div class="slider" data-slider>';
+  // Kein aria-label auf der <section>: Den Namen trägt die scrollbare Region (slider__track). Doppelt vergeben wären es zwei gleichnamige Landmarks.
+  echo '<section class="section slider-section" id="case-slider"><div class="wrap"><div class="slider" data-slider>';
   // Pfeile nur mit JS und nur, wenn es etwas zu scrollen gibt (slider.ts blendet sie ein)
   echo '<div class="slider__controls" hidden>';
   echo '<button class="slider__button" type="button" data-slider-prev aria-label="' . e(t('slider.prev')) . '"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></button>';
@@ -161,7 +162,8 @@ function case_slider(string $label, string $dir, array $slides): void {
  * $posterBase ist der Pfad ohne Endung (erwartet <posterBase>.jpg).
  */
 function case_video(string $label, string $mp4, string $posterBase, string $caption): void {
-  echo '<section class="section" aria-label="' . e($label) . '"><div class="wrap"><figure class="case-figure case-video">';
+  // Name nur am <video> (wie beim Slider: keine zweite, gleichnamige Landmark)
+  echo '<section class="section"><div class="wrap"><figure class="case-figure case-video">';
   echo '<video controls playsinline preload="metadata" poster="' . e($posterBase) . '.jpg" aria-label="' . e($label) . '">';
   echo '<source src="' . e($mp4) . '" type="video/mp4">' . e(t('video.fallback')) . ' <a href="' . e($mp4) . '">' . e(t('video.download')) . '</a>';
   echo '</video><figcaption>' . e($caption) . '</figcaption></figure></div></section>';

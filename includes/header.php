@@ -33,9 +33,7 @@ $serviceItems = function (string $themeId) use ($onEasy): void { ?>
                 </li>
                 <li>
                     <button <?= $themeId ?> class="icon-button theme-toggle" data-theme-toggle type="button" aria-pressed="false"
-                        aria-label="<?= e(t('theme.activate')) ?>"
-                        data-label-activate="<?= e(t('theme.activate')) ?>"
-                        data-label-deactivate="<?= e(t('theme.deactivate')) ?>">
+                        aria-label="<?= e(t('theme.label')) ?>">
                         <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                             <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" />
                         </svg>

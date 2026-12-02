@@ -141,7 +141,8 @@ $archive = [
             </div>
         </section>
 
-        <section class="projects" aria-label="<?= e(t('projects.title')) ?>">
+        <?php /* Ohne aria-label: derselbe Name wie die Überschrift oben ergäbe zwei gleichnamige Landmarks */ ?>
+        <section class="projects">
             <div class="wrap">
                 <div class="grid project-grid project-grid--page">
                     <?php foreach ($projects as $p): ?>

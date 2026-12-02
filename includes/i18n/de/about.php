@@ -22,7 +22,7 @@ return [
   'about.st.1.o' => 'weng.eu · Berlin',
   'about.st.1.x' => 'Kundenprojekte vom Konzept bis zur Betreuung, seit 2025 hauptberuflich. Viele Kunden bleiben lange, etwa Pangolin Doxx Film (seit 2015) und die Park-Klinik Birkenwerder (seit 2017).',
   'about.st.2.p' => '2015 – 2025',
-  'about.st.2.t' => 'Senior Webdesigner & Frontend-Entwickler',
+  'about.st.2.t' => 'Senior Webdesigner (Schwerpunkt Frontend-Entwicklung)',
   'about.st.2.o' => 'STRATO (IONOS Group) · Berlin',
   'about.st.2.x' => 'Responsive Frontends und UI-Komponenten für die Shop-Plattform. Accessibility im Team vorangetrieben, Code Reviews, Einarbeitung neuer Kolleginnen und Kollegen, interne Schulungen.',
   'about.st.3.p' => '2005 – 2014',
@@ -38,7 +38,7 @@ return [
   'about.st.5.o' => 'SAE Institute · Berlin',
   'about.st.5.x' => '',
   'about.st.6.p' => '1994 – 1998',
-  'about.st.6.t' => 'Studium Kommunikationsdesign & Art Direction',
+  'about.st.6.t' => 'Kommunikationsdesign & Art Direction',
   'about.st.6.o' => 'Hamburger Akademie · Hamburg',
   'about.st.6.x' => '',
 
