@@ -58,7 +58,7 @@ return [
   'a11y.status.1'     => 'Diese Erklärung gilt für weng.eu in deutscher und englischer Sprache. Die Website ist mit den WCAG 2.2, Konformitätsstufe AA, teilweise vereinbar. Die Ausnahmen stehen im nächsten Abschnitt.',
   'a11y.status.2'     => 'Die WCAG 2.2 AA gehen über das hinaus, was die BITV 2.0 technisch verlangt: Sie verweist über die Norm EN 301 549 auf die WCAG 2.1 AA.',
   'a11y.limits.title' => 'Nicht barrierefreie Inhalte',
-  'a11y.limits.1'     => 'Die beiden historischen Flash-Intros auf den Projektseiten Holzbläser und Toma Multivision haben keine Untertitel und keine Audiodeskription. Es sind Zeitdokumente; die Bildunterschrift sagt, was sie zeigen.',
+  'a11y.limits.1'     => 'Die beiden historischen Flash-Intros auf den Projektseiten Holzbläser und Toma Multivision enthalten nur Musik, keinen gesprochenen Text. Sie haben keine Untertitel und keine Audiodeskription. Es sind Zeitdokumente; die Bildunterschrift sagt, was sie zeigen.',
   'a11y.limits.2'     => 'Erläuterungen in Deutscher Gebärdensprache gibt es nicht. Eine Fassung in Einfacher Sprache gibt es.',
   'a11y.limits.3'     => 'Die Bedienung mit Screenreader ist noch nicht systematisch geprüft.',
   'a11y.method.title' => 'Wie ich geprüft habe',

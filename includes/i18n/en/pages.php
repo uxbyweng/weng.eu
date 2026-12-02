@@ -58,7 +58,7 @@ return [
   'a11y.status.1'     => 'This statement applies to weng.eu in German and English. The website is partially compliant with WCAG 2.2, conformance level AA. The exceptions are listed in the next section.',
   'a11y.status.2'     => 'WCAG 2.2 AA goes beyond the technical requirements of the German BITV 2.0, which refers to WCAG 2.1 AA via the standard EN 301 549.',
   'a11y.limits.title' => 'Non-accessible content',
-  'a11y.limits.1'     => 'The two historic Flash intros on the Holzbläser and Toma Multivision project pages have no captions and no audio description. They are period documents; the caption says what they show.',
+  'a11y.limits.1'     => 'The two historic Flash intros on the Holzbläser and Toma Multivision project pages contain only music, no spoken text. They have no captions and no audio description. They are period documents; the caption says what they show.',
   'a11y.limits.2'     => 'There are no explanations in German Sign Language. A version in Plain Language is available.',
   'a11y.limits.3'     => 'Operation with a screen reader has not been tested systematically yet.',
   'a11y.method.title' => 'How I tested',
