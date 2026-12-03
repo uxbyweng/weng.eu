@@ -6,14 +6,14 @@ return [
 
   'about.eyebrow'    => 'About me',
   'about.title'      => 'Code and design. For over 20 years.',
-  'about.lead1'      => 'I’m Karsten, a web designer and frontend developer in Berlin. I studied communication design and have been building websites for over 20 years: two decades at STRATO, and always for my own clients on the side. Since 2025 I do this full time.',
-  'about.lead2'      => 'I design and code myself. That is why nothing gets lost between design and implementation.',
+  'about.lead1'      => 'When I build a website, the first thing I want to know is what people are trying to do there. Do they want to book an appointment, check a price or take their time reading up? That shapes my designs. Sometimes a clearer label helps more than a new feature.',
+  'about.lead2'      => 'I design the pages and write the code myself. That way we can try out ideas in the browser early on and see together what works well. After launch, I’m still there for my clients whenever something needs to change.',
   'about.portrait.alt' => 'Portrait of Karsten Weng',
 
   'about.facts.place'      => 'Location',
   'about.facts.place.v'    => 'Berlin',
   'about.facts.focus'      => 'Focus',
-  'about.facts.focus.v'    => 'Web design, frontend, accessibility',
+  'about.facts.focus.v'    => 'Web development, web design and accessibility',
 
   'about.career.eyebrow' => 'Career',
   'about.career.title'   => 'Milestones',

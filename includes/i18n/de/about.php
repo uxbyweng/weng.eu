@@ -6,14 +6,14 @@ return [
 
   'about.eyebrow'    => 'Über mich',
   'about.title'      => 'Code und Design. Seit über 20 Jahren.',
-  'about.lead1'      => 'Ich bin Karsten, Webdesigner und Frontend-Entwickler in Berlin. Ich habe Kommunikationsdesign studiert und baue seit über 20 Jahren Websites: zwei Jahrzehnte bei STRATO, parallel immer für eigene Kunden. Seit 2025 mache ich das hauptberuflich.',
-  'about.lead2'      => 'Ich gestalte und programmiere selbst. Deshalb geht zwischen Entwurf und Umsetzung nichts verloren.',
+  'about.lead1'      => 'Wenn ich eine Website entwickle, interessiert mich zuerst, was die Menschen dort vorhaben. Wollen sie einen Termin buchen, einen Preis nachschauen oder sich in Ruhe informieren? Das prägt meine Entwürfe. Manchmal hilft eine klarere Beschriftung mehr als eine neue Funktion.',
+  'about.lead2'      => 'Ich gestalte die Seiten und schreibe den Code selbst. So können wir Ideen schon früh im Browser ausprobieren und gemeinsam sehen, was gut funktioniert. Auch nach dem Start bin ich für meine Kunden da, wenn sich etwas ändern soll.',
   'about.portrait.alt' => 'Porträt von Karsten Weng',
 
   'about.facts.place'      => 'Standort',
   'about.facts.place.v'    => 'Berlin',
   'about.facts.focus'      => 'Schwerpunkt',
-  'about.facts.focus.v'    => 'Webdesign, Frontend, Barrierefreiheit',
+  'about.facts.focus.v'    => 'Webentwicklung, Webdesign und Barrierefreiheit',
 
   'about.career.eyebrow' => 'Werdegang',
   'about.career.title'   => 'Stationen',

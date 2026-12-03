@@ -49,8 +49,8 @@
     --font-body: "Noto", system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-heading: "Quicksand", "Noto", system-ui, sans-serif;
     --text-base: 17px;
-    --text-h1-home: clamp(46px, 6.4vw, 84px);
-    --text-role: clamp(20px, 2vw, 26px); /* Rollenzeile unter dem Namen (Startseite) */
+    --text-hero-title: clamp(34px, 5vw, 64px); /* Leistungs-Headline der Startseite */
+    --text-hero-name: clamp(20px, 2vw, 26px); /* Name über der Headline (Startseite) */
     --text-h1: clamp(40px, 5.4vw, 72px);
     --text-h1-case: clamp(36px, 4.6vw, 60px);
     --text-h2: clamp(32px, 3.8vw, 46px);

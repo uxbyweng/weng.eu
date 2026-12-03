@@ -1,9 +1,14 @@
 <?php
 // Startseite. Texte 1:1 aus dem Design-Handoff (docs/…/design_handoff_weng_relaunch).
 return [
+  // Meta der Startseite (Title ca. 50–60 Zeichen, Description ca. 150–160 Zeichen)
+  'home.meta.title' => 'Frontend-Entwickler & Webdesigner in Berlin | WENG.EU',
+  'home.meta.desc'  => 'Ich gestalte und entwickle Websites: nutzerfreundlich, barrierefrei und schnell. Design und Technik aus einer Hand. Über 20 Jahre Erfahrung.',
+
   'home.hero.name'      => 'Karsten Weng',
-  'home.hero.role'      => 'Webdesigner & Frontend-Entwickler in Berlin',
-  'home.hero.lead'      => 'Design und Umsetzung aus einer Hand: barrierefreie, schnelle und wartbare Websites. Seit über 20 Jahren, für Kunden wie die Park-Klinik Birkenwerder.',
+  // Claim bewusst englisch (index.php setzt auf der deutschen Seite lang="en"); \n = Zeilenumbruch
+  'home.hero.role'      => "Websites.\nBuilt for people.",
+  'home.hero.lead'      => 'Code und Design aus einer Hand. Schnelle, barrierefreie Websites, auf denen sich Menschen gut zurechtfinden.',
   'home.hero.cta_projects' => 'Projekte ansehen',
   'home.hero.cta_contact'  => 'Kontakt aufnehmen',
   'home.hero.portrait_alt' => 'Porträt von Karsten Weng',

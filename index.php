@@ -4,7 +4,11 @@ require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/helpers.php';
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/head.php';
 
 $cspNonce = $_SERVER['CSP_NONCE'] ?? null;
-echo render_head([], $cspNonce); // Startseite: Standard-Title/-Description aus i18n (meta.default_*)
+// Eigene Meta-Texte der Startseite (includes/i18n/<de|en>/home.php); meta.default_* in common.php bleibt Rückfall für Seiten ohne eigene Texte
+echo render_head([
+    'title' => t('home.meta.title'),
+    'desc'  => t('home.meta.desc'),
+], $cspNonce);
 
 // Projekt-Karten teilen sich Aufbau und Link-Text
 $projectLink = fn(string $href, string $nameKey): string =>
@@ -42,7 +46,8 @@ $clients = [
                     <h1 class="hero__title">
                         <span class="hero__name"><?= e(t('home.hero.name')) ?></span>
                         <span class="visually-hidden"> – </span>
-                        <span class="hero__role"><?= e(t('home.hero.role')) ?></span>
+                        <?php // Claim ist auf beiden Sprachen englisch → lang="en" auf der deutschen Seite (WCAG 3.1.2); \n im Text = Zeilenumbruch ?>
+                        <span class="hero__role"<?= is_en() ? '' : ' lang="en"' ?>><?= nl2br(e(t('home.hero.role')), false) ?></span>
                     </h1>
                     <p class="lead hero__lead"><?= e(t('home.hero.lead')) ?></p>
                     <div class="hero__actions">

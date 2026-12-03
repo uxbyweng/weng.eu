@@ -1,9 +1,14 @@
 <?php
 // Home page (English). TODO Inhaber: Übersetzung prüfen – das ist die Außendarstellung auf Englisch.
 return [
+  // Home page meta (title approx. 50–60 characters, description approx. 150–160 characters)
+  'home.meta.title' => 'Web Design & Development in Berlin | WENG.EU',
+  'home.meta.desc'  => 'I design and build fast, accessible and user-friendly websites. From concept to launch, with over 20 years of experience.',
+
   'home.hero.name'      => 'Karsten Weng',
-  'home.hero.role'      => 'Web Designer & Frontend Developer in Berlin',
-  'home.hero.lead'      => 'Design and development from a single source: accessible, fast and maintainable websites. For over 20 years, for clients like Park-Klinik Birkenwerder.',
+  // \n = line break
+  'home.hero.role'      => "Websites.\nBuilt for people.",
+  'home.hero.lead'      => 'Code and design from a single source. Fast, accessible websites that are easy for people to find their way around.',
   'home.hero.cta_projects' => 'View projects',
   'home.hero.cta_contact'  => 'Get in touch',
   'home.hero.portrait_alt' => 'Portrait of Karsten Weng',
