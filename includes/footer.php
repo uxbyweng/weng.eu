@@ -41,7 +41,6 @@
 
         <div class="site-footer__bottom">
             <p><?= e(t('footer.copy', ['year' => date('Y')])) ?></p>
-            <p><?= e(t('footer.built')) ?></p>
         </div>
     </div>
 </footer>

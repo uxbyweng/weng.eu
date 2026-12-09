@@ -27,11 +27,11 @@ return [
   'project.lisa.kind' => 'Client project',
   'project.lisa.role' => 'Design & development',
   'project.lisa.alt'  => 'Home page of the website of Prof. Dr. Lisa Y. Haller',
-  'project.lisa.year' => '2024',
-  'project.lisa.text' => 'Modernisation of the WordPress website. PageSpeed before: around 60; now 100 (desktop) and 93 (mobile).',
+  'project.lisa.year' => '2026',
+  'project.lisa.text' => 'Redesign for a professor: academic web presence, custom admin area, WCAG 2.2 AA. PageSpeed 97 on mobile, 100 on desktop.',
 
   'project.bsv.name'  => 'Berlin Street View',
-  'project.bsv.alt'   => 'Berlin Street View: map with street view',
+  'project.bsv.alt'   => 'Berlin Street View: dark map of Berlin with the locations of street art',
 
   'home.clients.label' => 'Clients',
 

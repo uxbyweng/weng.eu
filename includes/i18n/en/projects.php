@@ -15,9 +15,9 @@ return [
   'projects.strato.name' => 'STRATO (IONOS Group)',
   'projects.strato.meta' => '2005 – 2025 · Web design & frontend in the shop platform team',
   'projects.strato.text' => 'Responsive frontends and UI components for the shop platform of one of Europe’s largest hosting providers, with over two million customer contracts.',
-  'projects.strato.alt'  => 'STRATO home page, as of April 2024',
+  'projects.strato.alt'  => 'STRATO home page, as of 2024',
 
-  'projects.bsv.meta' => 'Personal project · since 2026 · Concept, design, development',
+  'projects.bsv.meta' => 'Full-stack web app · since 2026 · Concept, design, development',
   'projects.bsv.text' => 'Web app for Berlin street art: upload photos and the location lands on the map automatically, read from the image data. Built with Next.js and TypeScript.',
 
   'projects.pd.name'  => 'Pangolin Doxx Film',

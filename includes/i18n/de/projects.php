@@ -16,9 +16,9 @@ return [
   'projects.strato.name' => 'STRATO (IONOS Group)',
   'projects.strato.meta' => '2005 – 2025 · Webdesign & Frontend im Shop-Plattform-Team',
   'projects.strato.text' => 'Responsive Frontends und UI-Komponenten für die Shop-Plattform eines der größten Hosting-Anbieter Europas, mit über zwei Millionen Kundenverträgen.',
-  'projects.strato.alt'  => 'Startseite von STRATO, Stand April 2024',
+  'projects.strato.alt'  => 'Startseite von STRATO, Stand 2024',
 
-  'projects.bsv.meta' => 'Eigenes Projekt · seit 2026 · Konzept, Design, Entwicklung',
+  'projects.bsv.meta' => 'Full-Stack-Web-App · seit 2026 · Konzept, Design, Entwicklung',
   'projects.bsv.text' => 'Web-App für Berliner Street Art: Fotos hochladen, der Standort kommt automatisch aus den Bilddaten auf die Karte. Gebaut mit Next.js und TypeScript.',
 
   'projects.pd.name'  => 'Pangolin Doxx Film',

@@ -89,6 +89,11 @@
     text-wrap: balance;
 }
 
+/* „people“ im Claim in Markenrot (große Schrift: Kontrast ≥ 3:1 reicht, beide Themes erfüllen ihn) */
+.hero__accent {
+    color: var(--color-accent);
+}
+
 /* Lead: ein knapper Satz, Gewicht 400 (Noto hat kein 300) */
 .hero__lead {
     max-width: 32em;
@@ -178,9 +183,15 @@
         transition: box-shadow 0.2s;
     }
 
-    &:hover .project-media {
+    &:hover .project-media,
+    &:hover .screen__frame {
         box-shadow: var(--shadow-hover);
     }
+}
+
+/* Kachel mit gezeichnetem Browserrahmen (project_screen(), includes/screen.php) */
+.project-card .project-screen {
+    margin-bottom: 16px;
 }
 
 .project-meta {

@@ -58,10 +58,19 @@ const RULES: Rule[] = [
     { match: /^projects\/holzblaeser\/screen_/, widths: [600, 700, 900], jpg: true },
     { match: /^projects\/effectiveinenglish\/screen_/, widths: [600, 700, 900], jpg: true },
     { match: /^projects\/mimivenezia\/screen_/, widths: [600, 700, 900], jpg: true },
+    { match: /^projects\/strato\/screen-strato-/, widths: [600, 700, 900], jpg: true },
+    { match: /^projects\/pangolin-doxx\/screen-home-mobile$/, max: 600, jpg: true },
     { match: /^projects\/pangolin-doxx\//, widths: [600, 700, 900], jpg: true },
+    // PNG-Quelle, Fallback trotzdem JPG: og:image der Lisa-Seite verweist auf .jpg
+    { match: /^projects\/lisa\//, widths: [600, 700, 900], jpg: true },
+    // Handy-Screenshot: im Slider höchstens ca. 250 px breit, 600 px reichen auch für Retina
+    { match: /^projects\/park-klinik\/screen-startseite-mobile/, max: 600, jpg: true },
+    { match: /^projects\/park-klinik\//, widths: [600, 700, 900], jpg: true },
     // Fallback immer JPG: Die Seite verweist für og:image auf .jpg, egal ob die Quelle (Dummy) PNG oder später JPG ist
     { match: /^projects\/architekturbuero\//, widths: [600, 700, 900], jpg: true },
     { match: /^projects\/berlin-street-view\/berlin-street-view-mobile/, max: 600 },
+    { match: /^projects\/berlin-street-view\/screen-berlin-street-view-mobile-/, max: 600, jpg: true },
+    { match: /^projects\/berlin-street-view\/screen-/, widths: [600, 700, 900], jpg: true },
     { match: /^projects\//, widths: [600, 700, 900] },
 ];
 

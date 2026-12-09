@@ -13,6 +13,9 @@ declare(strict_types=1);
  * Parameter mit der Endung "Html" enthalten bereits sicheres HTML (z. B. Links, todo()).
  */
 
+// Gezeichneter Browser-/Handyrahmen für Screenshots ohne Browser-UI (Option 'frame' in case_head und case_slider)
+require_once __DIR__ . '/screen.php';
+
 /** Pfade eines Icons (Lucide-Stil: 24er Raster, nur Linie). Aufruf: <svg viewBox="0 0 24 24"><?= case_icon('gauge') ?></svg> */
 function case_icon(string $name): string {
   static $icons = [
@@ -50,8 +53,10 @@ function case_ext_link(string $url, string $label, bool $nofollow = false): stri
 /**
  * Kopf (über der Falz): links Überzeile, H1 und Einleitung, rechts der Screenshot (50 : 50; auf dem Smartphone darunter), darunter der Steckbrief über die volle Breite.
  * @param array<int, array{0:string, 1:string}> $facts [Beschriftung, Wert als sicheres HTML] – üblich: Zeitraum, Rolle, Live (optional Code)
- * @param array{dir?:string, base?:string, alt?:string, caption?:string} $shot optional: dir (Bildschlüssel-Präfix, z. B. 'projects/lisa/'), base (Dateiname ohne Endung,
- *        das Bild enthält schon den Browser-Rahmen), alt, caption. Maße und Varianten kommen aus dem Bild-Manifest (siehe img_picture() in helpers.php).
+ * @param array{dir?:string, base?:string, alt?:string, caption?:string, frame?:bool|array<string, mixed>} $shot optional: dir (Bildschlüssel-Präfix, z. B. 'projects/lisa/'),
+ *        base (Dateiname ohne Endung), alt, caption. Maße und Varianten kommen aus dem Bild-Manifest (siehe img_picture() in helpers.php).
+ *        Ohne frame enthält das Bild schon den Browser-Rahmen. Mit frame (true oder Optionen für screen_frame(), z. B. ['url' => 'example.de'])
+ *        ist es ein reiner Screenshot, den Rahmen zeichnet includes/screen.php.
  */
 function case_head(string $eyebrow, string $title, string $lead, array $facts, array $shot = []): void {
   echo '<header class="page-head page-head--case"><div class="wrap case-hero' . ($shot ? ' case-hero--shot' : '') . '"><div class="case-hero__text">';
@@ -61,9 +66,19 @@ function case_head(string $eyebrow, string $title, string $lead, array $facts, a
   echo '</div>';
   if ($shot) {
     // Klick springt zum Slider weiter unten (dort steht derselbe Screenshot als erstes Bild)
-    echo '<figure class="case-figure case-hero__figure"><a class="case-hero__link" href="#case-slider" aria-label="' . e($shot['caption'] . ' – ' . t('case.jump')) . '">';
-    echo img_picture($shot['dir'] . $shot['base'], '', ['sizes' => '(min-width: 900px) 540px, 100vw', 'lazy' => false, 'priority' => 'high']);
-    echo '</a><figcaption>' . e($shot['caption']) . '</figcaption></figure>';
+    $jump = $shot['caption'] . ' – ' . t('case.jump');
+    // Halbe Inhaltsbreite; der Container wächst bis 1600px (--container-max in tokens.css)
+    $sizes = '(min-width: 1920px) 712px, (min-width: 1280px) calc(31.25vw + 112px), (min-width: 900px) calc(50vw - 88px), 100vw';
+    $imgOpts = ['sizes' => $sizes, 'lazy' => false, 'priority' => 'high'];
+    if (!empty($shot['frame'])) {
+      echo screen_frame($shot['dir'] . $shot['base'], '', [
+        'class' => 'case-hero__figure', 'href' => '#case-slider', 'label' => $jump, 'caption' => $shot['caption'],
+      ] + $imgOpts + (is_array($shot['frame']) ? $shot['frame'] : []));
+    } else {
+      echo '<figure class="case-figure case-hero__figure"><a class="case-hero__link" href="#case-slider" aria-label="' . e($jump) . '">';
+      echo img_picture($shot['dir'] . $shot['base'], '', $imgOpts);
+      echo '</a><figcaption>' . e($shot['caption']) . '</figcaption></figure>';
+    }
   }
   // Steckbrief über die volle Breite unter Text und Screenshot
   echo '<dl class="case-facts">';
@@ -75,7 +90,9 @@ function case_head(string $eyebrow, string $title, string $lead, array $facts, a
 
 /** Der Screenshot aus dem Kopf als erste Folie des Sliders (gleiche Struktur wie $shot in case_head, siehe case_slider). */
 function case_shot_slide(array $shot): array {
-  return ['base' => $shot['base'], 'alt' => $shot['alt'], 'caption' => $shot['caption']];
+  $slide = ['base' => $shot['base'], 'alt' => $shot['alt'], 'caption' => $shot['caption']];
+  if (!empty($shot['frame'])) $slide['frame'] = $shot['frame'];
+  return $slide;
 }
 
 /**
@@ -137,7 +154,8 @@ function case_steps(string $title, array $steps): void {
  * Bilder als horizontaler Slider (Scroll-Snap; Pfeile kommen per JS aus src/ts/modules/slider.ts).
  * Eine Folie ist ein Array: base (Dateiname ohne Endung, Schlüssel = $dir . base, siehe img_picture() in helpers.php), alt, caption;
  * optional bare (true = ohne Rahmen/Schatten, z. B. Geräte-Mockup mit transparenten Ecken). Maße, Varianten und Fallback kommen aus dem Bild-Manifest.
- * @param array<int, array{base:string, alt:string, caption:string, bare?:bool}> $slides
+ * optional frame (true oder Optionen für screen_frame(), z. B. ['url' => 'example.de']): reiner Screenshot im gezeichneten Rahmen (includes/screen.php).
+ * @param array<int, array{base:string, alt:string, caption:string, bare?:bool, frame?:bool|array<string, mixed>}> $slides
  */
 function case_slider(string $label, string $dir, array $slides): void {
   // Kein aria-label auf der <section>: Den Namen trägt die scrollbare Region (slider__track). Doppelt vergeben wären es zwei gleichnamige Landmarks.
@@ -149,6 +167,13 @@ function case_slider(string $label, string $dir, array $slides): void {
   echo '</div>';
   echo '<div class="slider__track" data-slider-track tabindex="0" role="region" aria-label="' . e($label) . '">';
   foreach ($slides as $slide) {
+    if (!empty($slide['frame'])) {
+      // Die Höhe gibt .slider__slide img vor (--slider-height), der Rahmen folgt der Bildbreite
+      echo screen_frame($dir . $slide['base'], $slide['alt'], [
+        'class' => 'slider__slide', 'caption' => $slide['caption'], 'small_below' => 700,
+      ] + (is_array($slide['frame']) ? $slide['frame'] : []));
+      continue;
+    }
     echo '<figure class="case-figure slider__slide' . (!empty($slide['bare']) ? ' slider__slide--bare' : '') . '">';
     // Smartphone: kleinste Variante (die Folien sind dort ohnehin niedrig)
     echo img_picture($dir . $slide['base'], $slide['alt'], ['small_below' => 700]);

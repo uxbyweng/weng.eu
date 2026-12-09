@@ -33,6 +33,7 @@
     --color-line-2: #dfe4e4;
     --color-input-line: #b9c3c3;
     --color-dot: #d5dbdb;
+    --color-device: #a6a6a6; /* Gehäuse des Handy-Rahmens (Screen-Komponente), in beiden Themes gleich */
 
     /* Dunkle Bänder (Erfahrung, Ergebnis, Weiterbildung): im hellen Theme die Überschriftenfarbe, im dunklen eine hellere Fläche */
     --color-band: var(--color-heading);
@@ -68,12 +69,14 @@
     --shadow-frame: 0 30px 70px -36px rgb(34 55 63 / 0.45);
     --shadow-badge: 0 12px 32px -12px rgb(34 55 63 / 0.45);
     --shadow-hover: 0 10px 28px -14px rgb(34 55 63 / 0.35);
+    --shadow-screen: 0 6px 18px -12px rgb(34 55 63 / 0.18); /* Screen-Komponente: nur ein Hauch, die Kontur macht der Rahmen */
 
     /* Abstände */
     --gutter: clamp(20px, 5vw, 56px);
     --section-space: clamp(64px, 9vw, 120px);
     --card-padding: clamp(24px, 3vw, 36px);
-    --container-max: 1200px;
+    /* Wächst mit dem Fenster: 1200px bis 1280px Fensterbreite, dann linear bis 1600px bei 1920px (Full HD) */
+    --container-max: clamp(1200px, 62.5vw + 400px, 1600px);
 
     color-scheme: light;
 }
@@ -109,6 +112,7 @@
     --shadow-frame: 0 30px 70px -36px rgb(0 0 0 / 0.7);
     --shadow-badge: 0 12px 32px -12px rgb(0 0 0 / 0.7);
     --shadow-hover: 0 10px 28px -14px rgb(0 0 0 / 0.6);
+    --shadow-screen: 0 6px 18px -12px rgb(0 0 0 / 0.4);
 
     color-scheme: dark;
 }

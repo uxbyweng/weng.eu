@@ -2,6 +2,7 @@
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/lang.php';
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/helpers.php';
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/head.php';
+require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/screen.php';
 
 $meta = [
     'title' => t('projects.meta.title'),
@@ -14,10 +15,10 @@ $link = fn(string $href, string $labelKey, string $nameKey): string =>
     '<a class="project-link" href="' . e(url($href)) . '">' . e(t($labelKey)) .
     '<span class="visually-hidden">: ' . e(t($nameKey)) . '</span> ' . chevron_icon() . '</a>';
 
-// Reihenfolge: laufende Kunden zuerst (Park-Klinik seit 2017, Pangolin seit 2015), dann Haller, STRATO, eigenes Projekt.
+// Reihenfolge: laufende Kunden zuerst (Park-Klinik seit 2017, Pangolin seit 2015), dann Haller, STRATO, Berlin Street View.
 $projects = [
     [
-        'img' => project_picture('park-klinik/screen-startseite-redesign-park-klinik-birkenwerder', t('project.pk.alt'), false),
+        'img' => project_screen('park-klinik/screen-park-klinik-home', t('project.pk.alt'), 'park-klinik-birkenwerder.de', false),
         'meta' => e(t('projects.pk.meta')),
         'name' => t('project.pk.name'),
         'text' => e(t('projects.pk.text')),
@@ -25,7 +26,7 @@ $projects = [
         'link' => $link('/projekte/park-klinik/', 'project.read', 'project.pk.name'),
     ],
     [
-        'img' => project_picture('pangolin-doxx/screen-startseite-pangolin-doxx', t('projects.pd.alt'), false),
+        'img' => project_screen('pangolin-doxx/screen-startseite-pangolin-doxx', t('projects.pd.alt'), 'pangolin-doxx.com', false),
         'meta' => e(t('projects.pd.meta')),
         'name' => t('projects.pd.name'),
         'text' => e(t('projects.pd.text')),
@@ -33,7 +34,7 @@ $projects = [
         'link' => $link('/projekte/pangolin-doxx/', 'projects.view', 'projects.pd.name'),
     ],
     [
-        'img' => project_picture('lisa/screen-startseite-lisa-yashodhara-haller', t('project.lisa.alt')),
+        'img' => project_screen('lisa/screen-lisa-starsteite', t('project.lisa.alt'), 'lisa-yashodhara-haller.de'),
         'meta' => e(t('project.lisa.year')) . ' · ' . e(t('project.lisa.role')),
         'name' => t('project.lisa.name'),
         'text' => e(t('project.lisa.text')),
@@ -41,7 +42,7 @@ $projects = [
         'link' => $link('/projekte/lisa/', 'project.read', 'project.lisa.name'),
     ],
     [
-        'img' => project_picture('strato/screen-startseite-strato-april-2024', t('projects.strato.alt')),
+        'img' => project_screen('strato/screen-strato-home-2024', t('projects.strato.alt'), 'strato.de'),
         'meta' => e(t('projects.strato.meta')),
         'name' => t('projects.strato.name'),
         'text' => e(t('projects.strato.text')),
@@ -58,7 +59,7 @@ $projects = [
         'link' => $link('/projekte/architekturbuero/', 'projects.view', 'arch.client'),
     ],
     [
-        'img' => project_picture('berlin-street-view/teaser-berlin-street-view', t('project.bsv.alt')),
+        'img' => project_screen('berlin-street-view/screen-berlin-street-view-map-view', t('project.bsv.alt'), 'berlin-street-view.de/map'),
         'meta' => e(t('projects.bsv.meta')),
         'name' => t('project.bsv.name'),
         'text' => e(t('projects.bsv.text')),

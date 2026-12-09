@@ -2,6 +2,7 @@
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/lang.php';
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/helpers.php';
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/head.php';
+require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/screen.php';
 
 $cspNonce = $_SERVER['CSP_NONCE'] ?? null;
 // Eigene Meta-Texte der Startseite (includes/i18n/<de|en>/home.php); meta.default_* in common.php bleibt Rückfall für Seiten ohne eigene Texte
@@ -46,8 +47,8 @@ $clients = [
                     <h1 class="hero__title">
                         <span class="hero__name"><?= e(t('home.hero.name')) ?></span>
                         <span class="visually-hidden"> – </span>
-                        <?php // Claim ist auf beiden Sprachen englisch → lang="en" auf der deutschen Seite (WCAG 3.1.2); \n im Text = Zeilenumbruch ?>
-                        <span class="hero__role"<?= is_en() ? '' : ' lang="en"' ?>><?= nl2br(e(t('home.hero.role')), false) ?></span>
+                        <?php // Claim ist auf beiden Sprachen englisch → lang="en" auf der deutschen Seite (WCAG 3.1.2); \n im Text = Zeilenumbruch; „people“ in Markenrot ?>
+                        <span class="hero__role"<?= is_en() ? '' : ' lang="en"' ?>><?= preg_replace('/\bpeople\b/', '<span class="hero__accent">$0</span>', nl2br(e(t('home.hero.role')), false)) ?></span>
                     </h1>
                     <p class="lead hero__lead"><?= e(t('home.hero.lead')) ?></p>
                     <div class="hero__actions">
@@ -76,7 +77,7 @@ $clients = [
                     <article class="project-card">
                         <h3><?= e(t('project.pk.name')) ?></h3>
                         <a class="project-media-link" href="<?= e(url('/projekte/park-klinik/')) ?>" tabindex="-1" aria-hidden="true">
-                            <?= project_picture('park-klinik/screen-startseite-redesign-park-klinik-birkenwerder', t('project.pk.alt')) ?>
+                            <?= project_screen('park-klinik/screen-park-klinik-home', t('project.pk.alt'), 'park-klinik-birkenwerder.de') ?>
                         </a>
                         <p class="project-meta"><?= e(t('project.pk.meta')) ?></p>
                         <p><?= e(t('project.pk.text')) ?></p>
@@ -86,7 +87,7 @@ $clients = [
                     <article class="project-card">
                         <h3><?= e(t('project.lisa.name')) ?></h3>
                         <a class="project-media-link" href="<?= e(url('/projekte/lisa/')) ?>" tabindex="-1" aria-hidden="true">
-                            <?= project_picture('lisa/screen-startseite-lisa-yashodhara-haller', t('project.lisa.alt')) ?>
+                            <?= project_screen('lisa/screen-lisa-starsteite', t('project.lisa.alt'), 'lisa-yashodhara-haller.de') ?>
                         </a>
                         <p class="project-meta"><?= e(t('project.lisa.kind')) ?> · <?= e(t('project.lisa.year')) ?> · <?= e(t('project.lisa.role')) ?></p>
                         <p><?= e(t('project.lisa.text')) ?></p>

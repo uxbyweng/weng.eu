@@ -35,7 +35,7 @@ return [
   'services.3.i3'    => 'Technical SEO',
   'services.3.i4'    => 'Structured data (JSON-LD)',
   'services.3.e1'    => 'Core Web Vitals of Park-Klinik',
-  'services.3.e2'    => 'PageSpeed 100 and 93 for Prof. Dr. Lisa Y. Haller',
+  'services.3.e2'    => 'WCAG 2.2 AA and PageSpeed 97/100 for Prof. Dr. Lisa Y. Haller',
 
   'services.process.eyebrow' => 'Process',
   'services.process.title'   => 'How a project works',

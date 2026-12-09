@@ -3,6 +3,7 @@ require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/lang.php';
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/helpers.php';
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/head.php';
 require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/text-blocks.php';
+require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/screen.php';
 
 $meta = [
     'title' => t('easy.meta.title'),
@@ -17,12 +18,13 @@ $replace = [
     '{form}'  => '<a href="' . e(url('/kontakt/')) . '">' . e(t('easy.contact.form')) . '</a>',
 ];
 
-// Beispiele (gleiche Reihenfolge wie auf der Projektseite): Kürzel (Textschlüssel easy.ex.<id>.*), Bildpfad ohne Endung, Projektseite
+// Beispiele (gleiche Reihenfolge wie auf der Projektseite): Kürzel (Textschlüssel easy.ex.<id>.*), Bildpfad ohne Endung, Projektseite,
+// Domain für den gezeichneten Browserrahmen (leer = der Screenshot enthält den Rahmen schon)
 $examples = [
-    ['pk',     'park-klinik/screen-startseite-redesign-park-klinik-birkenwerder', '/projekte/park-klinik/'],
-    ['pd',     'pangolin-doxx/screen-startseite-pangolin-doxx',                   '/projekte/pangolin-doxx/'],
-    ['lisa',   'lisa/screen-startseite-lisa-yashodhara-haller',                   '/projekte/lisa/'],
-    ['strato', 'strato/screen-startseite-strato-april-2024',                      '/projekte/strato/'],
+    ['pk',     'park-klinik/screen-park-klinik-home',           '/projekte/park-klinik/', 'park-klinik-birkenwerder.de'],
+    ['pd',     'pangolin-doxx/screen-startseite-pangolin-doxx', '/projekte/pangolin-doxx/', 'pangolin-doxx.com'],
+    ['lisa',   'lisa/screen-lisa-starsteite',                   '/projekte/lisa/', 'lisa-yashodhara-haller.de'],
+    ['strato', 'strato/screen-strato-home-2024',                '/projekte/strato/', 'strato.de'],
 ];
 ?>
 
@@ -76,9 +78,9 @@ $examples = [
             <div class="wrap">
                 <h2 id="easy-examples"><?= e(t('easy.examples.title')) ?></h2>
                 <div class="easy-examples">
-                    <?php foreach ($examples as [$id, $image, $href]): ?>
+                    <?php foreach ($examples as [$id, $image, $href, $domain]): ?>
                         <article class="easy-example">
-                            <?= project_picture($image, t("easy.ex.$id.alt")) ?>
+                            <?= $domain !== '' ? project_screen($image, t("easy.ex.$id.alt"), $domain) : project_picture($image, t("easy.ex.$id.alt")) ?>
                             <h3><?= e(t("easy.ex.$id.title")) ?></h3>
                             <div class="easy-text"><?= render_text_blocks("easy.ex.$id", $replace) ?></div>
                             <a class="project-link" href="<?= e(url($href)) ?>"><?= e(t('easy.examples.link')) ?><span class="visually-hidden">: <?= e(t("easy.ex.$id.title")) ?></span> <?= chevron_icon() ?></a>

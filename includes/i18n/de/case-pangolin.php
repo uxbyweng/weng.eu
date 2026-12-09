@@ -49,7 +49,9 @@ return [
   'pdcase.work.4.t'       => 'Betrieb & Pflege',
   'pdcase.work.4.x'       => 'Die Seite läuft seit 2015 auf einem kleinen eigenen System statt auf einem Standard-CMS, ohne Plugin-Updates. Bilder werden komprimiert und erst beim Scrollen geladen.',
 
-  'pdcase.slider.label'   => 'Bilder der Website von Pangolin Doxx Film: Filmseite und Blog-Admin',
+  'pdcase.slider.label'   => 'Bilder der Website von Pangolin Doxx Film: Smartphone-Ansicht, Filmseite und Blog-Admin',
+  'pdcase.mobile.alt'     => 'Die Startseite auf dem Smartphone: Logo mit Pangolin und Menü-Button, darunter die Filme „Hitzewelle – wir kühlen unsere Stadt!“ und „Freddy – ich tauche nach Geisternetzen“ untereinander mit Bild, Land und Jahr',
+  'pdcase.mobile.caption' => 'Die Startseite auf dem Smartphone',
   'pdcase.film.alt'       => 'Filmseite „Sleepless Birds“ auf der Website von Pangolin Doxx Film',
   'pdcase.film.caption'   => 'Filmseite mit Inhaltsangabe, Credits, Pressestimmen, Festivalauswahl, Trailer und Fotogalerie',
   'pdcase.admin.alt'      => 'News-Admin der Website (PHP/SQLite): Übersicht aller Beiträge mit Bearbeiten und Löschen',

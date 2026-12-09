@@ -56,12 +56,12 @@ return [
   'pkcase.steps.6.x'     => 'German and English under their own URLs with hreflang and canonicals, structured data (JSON-LD, MedicalOrganization), alt texts for all images. A custom consent module: external services only load after consent.',
 
   'pkcase.slider.label'   => 'Images of the new website: smartphone view, subpages and living style guide',
-  'pkcase.mobile.alt'     => 'The new home page on a smartphone: logo and menu button, photo of the doctors’ team, headline “Plastic and Aesthetic Surgery” (in German), a “Beratung vereinbaren” (book a consultation) button and an image card of the clinic',
+  'pkcase.mobile.alt'     => 'The new home page on a smartphone: logo and menu button, photo of the doctors’ team, headline “Plastic and Aesthetic Surgery” (in German), the buttons “Online-Termin buchen” (book online) and “Jetzt anrufen” (call now) and an image card of the clinic',
   'pkcase.mobile.caption' => 'The new home page on a smartphone',
 
   'pkcase.treatment.alt'     => 'Treatment page of Park-Klinik on breast augmentation with own fat (in German): headline with appointment button and photo, content navigation on the left, five cards on the right showing price, surgery time, anaesthesia, stay and aftercare',
   'pkcase.treatment.caption' => 'Treatment page with content navigation and the key facts on price, duration, anaesthesia, stay and aftercare',
-  'pkcase.news.alt'          => 'News article “DGPRÄC in Düsseldorf” (in German): the title on the left, a photo with the poster of the 56th annual congress on the right, below it tags, text, author and an appointment box with phone and email',
+  'pkcase.news.alt'          => 'News article “Save the Date! Erweitern Sie Ihre chirurgische Expertise!” (in German): the title on the left, the invitation to the BEAULI™ Clinical Education Day with a team photo on the right, below it tags, text, author and an appointment box with phone and email',
   'pkcase.news.caption'      => 'News article with a header image, tags, author and appointment box',
   'pkcase.guide.alt'      => 'The Park-Klinik living style guide (in German): content navigation on the left, the colour palette on the right with cards for brand blue, title blue, pink, warm, ink and more, each showing the hex value, the CSS variable and whether the value matches the documentation',
   'pkcase.guide.caption'  => 'The living style guide: colour values are read live from the CSS and checked against the documentation',

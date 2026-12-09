@@ -7,7 +7,7 @@ return [
 
   'home.hero.name'      => 'Karsten Weng',
   // Claim bewusst englisch (index.php setzt auf der deutschen Seite lang="en"); \n = Zeilenumbruch
-  'home.hero.role'      => "Websites.\nBuilt for people.",
+  'home.hero.role'      => "Websites. Built for people.",
   'home.hero.lead'      => 'Code und Design aus einer Hand. Schnelle, barrierefreie Websites, auf denen sich Menschen gut zurechtfinden.',
   'home.hero.cta_projects' => 'Projekte ansehen',
   'home.hero.cta_contact'  => 'Kontakt aufnehmen',
@@ -27,11 +27,11 @@ return [
   'project.lisa.kind' => 'Kundenprojekt',
   'project.lisa.role' => 'Design & Umsetzung',
   'project.lisa.alt'  => 'Startseite der Website von Prof. Dr. Lisa Y. Haller',
-  'project.lisa.year' => '2024',
-  'project.lisa.text' => 'Modernisierung der WordPress-Website. PageSpeed vorher rund 60, heute 100 (Desktop) und 93 (Mobile).',
+  'project.lisa.year' => '2026',
+  'project.lisa.text' => 'Redesign für eine Professorin: akademischer Auftritt, eigener Admin-Bereich, WCAG 2.2 AA. PageSpeed 97 mobil, 100 Desktop.',
 
   'project.bsv.name'  => 'Berlin Street View',
-  'project.bsv.alt'   => 'Berlin Street View: Karte mit Straßenansicht',
+  'project.bsv.alt'   => 'Berlin Street View: dunkle Berlin-Karte mit den Fundorten der Street Art',
 
   'home.clients.label' => 'Kunden',
 

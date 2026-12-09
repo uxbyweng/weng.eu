@@ -49,7 +49,9 @@ return [
   'pdcase.work.4.t'       => 'Operation & maintenance',
   'pdcase.work.4.x'       => 'The site has run since 2015 on a small custom system instead of a standard CMS, without plugin updates. Images are compressed and only load as you scroll.',
 
-  'pdcase.slider.label'   => 'Images of the Pangolin Doxx Film website: film page and blog admin',
+  'pdcase.slider.label'   => 'Images of the Pangolin Doxx Film website: smartphone view, film page and blog admin',
+  'pdcase.mobile.alt'     => 'The home page on a smartphone: logo with a pangolin and menu button, below it the films “Hitzewelle – wir kühlen unsere Stadt!” and “Freddy – ich tauche nach Geisternetzen” (in German) one below the other with image, country and year',
+  'pdcase.mobile.caption' => 'The home page on a smartphone',
   'pdcase.film.alt'       => 'Film page “Sleepless Birds” on the Pangolin Doxx Film website',
   'pdcase.film.caption'   => 'Film page with synopsis, credits, press reviews, festival selections, trailer and photo gallery',
   'pdcase.admin.alt'      => 'News admin of the website (PHP/SQLite): overview of all posts with edit and delete',

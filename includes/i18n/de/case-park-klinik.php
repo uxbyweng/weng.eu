@@ -57,12 +57,12 @@ return [
   'pkcase.steps.6.x'     => 'Deutsch und Englisch unter eigenen URLs mit hreflang und Canonicals, strukturierte Daten (JSON-LD, MedicalOrganization), Alt-Texte für alle Bilder. Eigenes Consent-Modul: Externe Dienste laden erst nach Zustimmung.',
 
   'pkcase.slider.label'   => 'Bilder der neuen Website: Smartphone-Ansicht, Unterseiten und Living Styleguide',
-  'pkcase.mobile.alt'     => 'Die neue Startseite auf dem Smartphone: Logo und Menü-Button, Foto des Ärzteteams, Überschrift „Plastische und Ästhetische Chirurgie“, Button „Beratung vereinbaren“ und eine Bildkarte der Klinik',
+  'pkcase.mobile.alt'     => 'Die neue Startseite auf dem Smartphone: Logo und Menü-Button, Foto des Ärzteteams, Überschrift „Plastische und Ästhetische Chirurgie“, Buttons „Online-Termin buchen“ und „Jetzt anrufen“ und eine Bildkarte der Klinik',
   'pkcase.mobile.caption' => 'Die neue Startseite auf dem Smartphone',
 
   'pkcase.treatment.alt'     => 'Behandlungsseite der Park-Klinik zur Brustvergrößerung mit Eigenfett: Überschrift mit Termin-Button und Foto, links die Inhaltsnavigation, rechts fünf Karten mit Preis, OP-Dauer, Narkose, Aufenthalt und Nachsorge',
   'pkcase.treatment.caption' => 'Behandlungsseite mit Inhaltsnavigation und den wichtigsten Eckdaten zu Preis, Dauer, Narkose, Aufenthalt und Nachsorge',
-  'pkcase.news.alt'          => 'Newsbeitrag „DGPRÄC in Düsseldorf“: links der Titel, rechts ein Foto mit dem Plakat der 56. Jahrestagung, darunter Schlagwörter, Text, Autorin und eine Terminbox mit Telefon und E-Mail',
+  'pkcase.news.alt'          => 'Newsbeitrag „Save the Date! Erweitern Sie Ihre chirurgische Expertise!“: links der Titel, rechts die Einladung zum BEAULI™ Clinical Education Day mit Teamfoto, darunter Schlagwörter, Text, Autorin und eine Terminbox mit Telefon und E-Mail',
   'pkcase.news.caption'      => 'Newsbeitrag mit Titelbild, Schlagwörtern, Autorin und Terminbox',
   'pkcase.guide.alt'      => 'Der Living Styleguide der Park-Klinik: links die Inhaltsnavigation, rechts die Farbpalette mit Karten zu Markenblau, Titelblau, Pink, Warm, Ink und weiteren Farben, jeweils mit Hex-Wert, CSS-Variable und dem Hinweis, ob der Wert mit der Doku übereinstimmt',
   'pkcase.guide.caption'  => 'Der Living Styleguide: Die Farbwerte kommen live aus dem CSS und werden gegen die Doku geprüft',

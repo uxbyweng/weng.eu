@@ -35,7 +35,7 @@ return [
   'services.3.i3'    => 'Technische SEO',
   'services.3.i4'    => 'Strukturierte Daten (JSON-LD)',
   'services.3.e1'    => 'Core Web Vitals der Park-Klinik',
-  'services.3.e2'    => 'PageSpeed 100 und 93 bei Prof. Dr. Lisa Y. Haller',
+  'services.3.e2'    => 'WCAG 2.2 AA und PageSpeed 97/100 bei Prof. Dr. Lisa Y. Haller',
 
   'services.process.eyebrow' => 'Ablauf',
   'services.process.title'   => 'So läuft ein Projekt ab',

@@ -6,10 +6,12 @@ require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/case-study.php';
 
 // MASTER für alle Projektseiten: Aufbau und Bausteine stehen in includes/case-study.php.
 $img = 'projects/park-klinik/';
+// Screenshots ohne Browser-UI, den Rahmen zeichnet screen_frame() (includes/screen.php, Option 'frame')
+$site = ['url' => 'park-klinik-birkenwerder.de'];
 $meta = [
     'title'    => t('pkcase.meta.title'),
     'desc'     => t('pkcase.meta.desc'),
-    'og_image' => img_url($img . 'screen-startseite-redesign-park-klinik-birkenwerder', '.jpg'),
+    'og_image' => img_url($img . 'screen-park-klinik-home', '.jpg'),
 ];
 $cspNonce = $_SERVER['CSP_NONCE'] ?? null;
 echo render_head($meta, $cspNonce);
@@ -23,7 +25,7 @@ echo render_head($meta, $cspNonce);
 
         <article aria-labelledby="case-title">
             <?php
-            $shot = ['dir' => $img, 'base' => 'screen-startseite-redesign-park-klinik-birkenwerder', 'alt' => t('pkcase.shot.alt'), 'caption' => t('pkcase.shot.caption')];
+            $shot = ['dir' => $img, 'base' => 'screen-park-klinik-home', 'alt' => t('pkcase.shot.alt'), 'caption' => t('pkcase.shot.caption'), 'frame' => $site];
             case_head(t('pkcase.eyebrow'), t('pkcase.title'), t('pkcase.lead'), [
                 [t('pkcase.facts.period'), e(t('pkcase.facts.period.v'))],
                 [t('pkcase.facts.role'), e(t('pkcase.facts.role.v'))],
@@ -48,10 +50,10 @@ echo render_head($meta, $cspNonce);
             ));
 
             case_slider(t('pkcase.slider.label'), $img, array_merge([case_shot_slide($shot)], [
-                ['base' => 'screen-startseite-mobile-redesign-park-klinik-birkenwerder', 'alt' => t('pkcase.mobile.alt'), 'caption' => t('pkcase.mobile.caption')],
-                ['base' => 'screen-brustvergroesserung-eigenfett-park-klinik-birkenwerder', 'alt' => t('pkcase.treatment.alt'), 'caption' => t('pkcase.treatment.caption')],
-                ['base' => 'screen-newsbeitrag-dgpraec-park-klinik-birkenwerder', 'alt' => t('pkcase.news.alt'), 'caption' => t('pkcase.news.caption')],
-                ['base' => 'screen-living-styleguide-park-klinik-birkenwerder', 'alt' => t('pkcase.guide.alt'), 'caption' => t('pkcase.guide.caption')],
+                ['base' => 'screen-startseite-mobile-redesign-park-klinik-birkenwerder', 'alt' => t('pkcase.mobile.alt'), 'caption' => t('pkcase.mobile.caption'), 'frame' => ['variant' => 'mobile']],
+                ['base' => 'screen-park-klinik-brustvergroesserung-mit-eigenfett', 'alt' => t('pkcase.treatment.alt'), 'caption' => t('pkcase.treatment.caption'), 'frame' => $site],
+                ['base' => 'screen-park-klinik-news-beitrag', 'alt' => t('pkcase.news.alt'), 'caption' => t('pkcase.news.caption'), 'frame' => $site],
+                ['base' => 'screen-park-klinik-styleguide', 'alt' => t('pkcase.guide.alt'), 'caption' => t('pkcase.guide.caption'), 'frame' => $site],
             ]));
             ?>
 

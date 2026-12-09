@@ -6,10 +6,12 @@ require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/case-study.php';
 
 // Aufbau wie der Master projekte/park-klinik/index.php (Bausteine: includes/case-study.php).
 $img = 'projects/lisa/';
+// Screenshots ohne Browser-UI, den Rahmen zeichnet screen_frame() (includes/screen.php, Option 'frame')
+$site = ['url' => 'lisa-yashodhara-haller.de'];
 $meta = [
     'title'    => t('lisa.meta.title'),
     'desc'     => t('lisa.meta.desc'),
-    'og_image' => img_url($img . 'screen-startseite-lisa-yashodhara-haller', '.jpg'),
+    'og_image' => img_url($img . 'screen-lisa-starsteite', '.jpg'),
 ];
 $cspNonce = $_SERVER['CSP_NONCE'] ?? null;
 echo render_head($meta, $cspNonce);
@@ -23,7 +25,7 @@ echo render_head($meta, $cspNonce);
 
         <article aria-labelledby="case-title">
             <?php
-            $shot = ['dir' => $img, 'base' => 'screen-startseite-lisa-yashodhara-haller', 'alt' => t('lisa.shot.alt'), 'caption' => t('lisa.shot.caption')];
+            $shot = ['dir' => $img, 'base' => 'screen-lisa-starsteite', 'alt' => t('lisa.shot.alt'), 'caption' => t('lisa.shot.caption'), 'frame' => $site];
             case_head(t('lisa.eyebrow'), t('lisa.title'), t('lisa.lead'), [
                 [t('lisa.facts.period'), e(t('lisa.facts.period.v'))],
                 [t('lisa.facts.role'), e(t('lisa.facts.role.v'))],
@@ -31,11 +33,11 @@ echo render_head($meta, $cspNonce);
             ], $shot);
 
             case_glance(t('lisa.results.title'), [
-                ['icon' => 'monitor', 'value' => t('lisa.results.1.v'), 'text' => t('lisa.results.1.t')],
-                ['icon' => 'smartphone', 'value' => t('lisa.results.2.v'), 'text' => t('lisa.results.2.t')],
-                ['icon' => 'shield', 'value' => t('lisa.results.3.v'), 'text' => t('lisa.results.3.t')],
-                ['icon' => 'lock', 'value' => t('lisa.results.4.v'), 'text' => t('lisa.results.4.t')],
-            ], ['PHP', 'HTML5', 'CSS3', 'Bootstrap 5', 'JavaScript', 'jQuery', 'Schema.org'], t('lisa.stack'), e(t('lisa.results.note')));
+                ['icon' => 'gauge', 'value' => t('lisa.results.1.v'), 'text' => t('lisa.results.1.t')],
+                ['icon' => 'shield', 'value' => t('lisa.results.2.v'), 'text' => t('lisa.results.2.t')],
+                ['icon' => 'database', 'value' => t('lisa.results.3.v'), 'text' => t('lisa.results.3.t')],
+                ['icon' => 'calendar', 'value' => t('lisa.results.4.v'), 'text' => t('lisa.results.4.t')],
+            ], ['PHP 8', 'SQLite', 'HTML', 'CSS', 'Vanilla JS', 'pa11y-ci', 'GitHub Actions'], t('lisa.stack'), e(t('lisa.results.note')));
 
             case_start(t('lisa.start.title'), [t('lisa.start.1'), t('lisa.start.2')]);
 
@@ -45,7 +47,13 @@ echo render_head($meta, $cspNonce);
             ));
 
             case_slider(t('lisa.slider.label'), $img, array_merge([case_shot_slide($shot)], [
-                ['base' => 'screen-lisa-about-page', 'alt' => t('lisa.about.alt'), 'caption' => t('lisa.about.caption')],
+                ['base' => 'screen-lisa-publikationen', 'alt' => t('lisa.pubs.alt'), 'caption' => t('lisa.pubs.caption'), 'frame' => $site],
+                ['base' => 'screen-lisa-presse-media', 'alt' => t('lisa.media.alt'), 'caption' => t('lisa.media.caption'), 'frame' => $site],
+                ['base' => 'screen-lisa-projekt-details', 'alt' => t('lisa.project.alt'), 'caption' => t('lisa.project.caption'), 'frame' => $site],
+                ['base' => 'screen-lisa-styleguide', 'alt' => t('lisa.guide.alt'), 'caption' => t('lisa.guide.caption'), 'frame' => $site],
+                // Admin-Bereich: Adresse bewusst leer (nicht öffentlich)
+                ['base' => 'screen-lisa-admin', 'alt' => t('lisa.admin.alt'), 'caption' => t('lisa.admin.caption'), 'frame' => true],
+                ['base' => 'screen-lisa-admin-publikationen', 'alt' => t('lisa.adminpub.alt'), 'caption' => t('lisa.adminpub.caption'), 'frame' => true],
             ]));
             ?>
             <?php // Kundenstimme: bewusst keine – das Zitat von 2023 war ein Dank vor Projektstart, kein Urteil über das Ergebnis ?>

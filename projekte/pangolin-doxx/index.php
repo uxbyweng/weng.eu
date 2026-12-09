@@ -6,6 +6,8 @@ require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/case-study.php';
 
 // Aufbau wie der Master projekte/park-klinik/index.php (Bausteine: includes/case-study.php).
 $img = 'projects/pangolin-doxx/';
+// Screenshots ohne Browser-UI, den Rahmen zeichnet screen_frame() (includes/screen.php, Option 'frame')
+$site = ['url' => 'pangolin-doxx.com'];
 $meta = [
     'title'    => t('pdcase.meta.title'),
     'desc'     => t('pdcase.meta.desc'),
@@ -23,7 +25,7 @@ echo render_head($meta, $cspNonce);
 
         <article aria-labelledby="case-title">
             <?php
-            $shot = ['dir' => $img, 'base' => 'screen-startseite-pangolin-doxx', 'alt' => t('pdcase.shot.alt'), 'caption' => t('pdcase.shot.caption')];
+            $shot = ['dir' => $img, 'base' => 'screen-startseite-pangolin-doxx', 'alt' => t('pdcase.shot.alt'), 'caption' => t('pdcase.shot.caption'), 'frame' => $site];
             case_head(t('pdcase.eyebrow'), t('pdcase.title'), t('pdcase.lead'), [
                 [t('pdcase.facts.period'), e(t('pdcase.facts.period.v'))],
                 [t('pdcase.facts.role'), e(t('pdcase.facts.role.v'))],
@@ -48,9 +50,10 @@ echo render_head($meta, $cspNonce);
             ));
 
             case_slider(t('pdcase.slider.label'), $img, array_merge([case_shot_slide($shot)], [
-                ['base' => 'screen-filmseite-sleepless-birds-pangolin-doxx', 'alt' => t('pdcase.film.alt'), 'caption' => t('pdcase.film.caption')],
-                ['base' => 'screen-news-admin-eins-pangolin-doxx', 'alt' => t('pdcase.admin.alt'), 'caption' => t('pdcase.admin.caption')],
-                ['base' => 'screen-news-admin-zwei-pangolin-doxx', 'alt' => t('pdcase.admin2.alt'), 'caption' => t('pdcase.admin2.caption')],
+                ['base' => 'screen-home-mobile', 'alt' => t('pdcase.mobile.alt'), 'caption' => t('pdcase.mobile.caption'), 'frame' => ['variant' => 'mobile']],
+                ['base' => 'screen-filmseite-sleepless-birds-pangolin-doxx', 'alt' => t('pdcase.film.alt'), 'caption' => t('pdcase.film.caption'), 'frame' => $site],
+                ['base' => 'screen-news-admin-eins-pangolin-doxx', 'alt' => t('pdcase.admin.alt'), 'caption' => t('pdcase.admin.caption'), 'frame' => $site],
+                ['base' => 'screen-news-admin-zwei-pangolin-doxx', 'alt' => t('pdcase.admin2.alt'), 'caption' => t('pdcase.admin2.caption'), 'frame' => $site],
             ]));
             ?>
 
