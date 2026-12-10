@@ -1,8 +1,11 @@
 {
     "workbench.colorCustomizations": {
-        "titleBar.activeBackground": "#7a0000",
+        "titleBar.activeBackground": "#044e6b",
         "titleBar.activeForeground": "#ffffff",
-        "titleBar.inactiveBackground": "#4d0000",
+        "titleBar.inactiveBackground": "#00314d",
         "titleBar.inactiveForeground": "#ffffffb3"
+    },
+    "workbench.editorAssociations": {
+        "README.md": "vscode.markdown.preview.editor"
     }
 }
