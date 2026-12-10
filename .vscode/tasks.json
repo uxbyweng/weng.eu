@@ -7,7 +7,7 @@
             "command": "bun run dev",
             "isBackground": true,
             "problemMatcher": [],
-            "detail": "PHP-Server + TS-Watcher + Live-Reload auf http://localhost:3000",
+            "detail": "PHP-Server + TS-Watcher + Live-Reload auf http://localhost:3018",
             "presentation": { "group": "projekt", "panel": "dedicated" },
             "runOptions": { "runOn": "folderOpen" }
         },
@@ -18,6 +18,16 @@
             "problemMatcher": [],
             "detail": "Claude Code im Projektordner",
             "presentation": { "group": "projekt", "panel": "dedicated", "focus": true },
+            "runOptions": { "runOn": "folderOpen" }
+        },
+        {
+            "label": "Git",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoLogo", "-NoExit", "-Command", "git status"],
+            "problemMatcher": [],
+            "detail": "Terminal mit git status, bleibt danach offen",
+            "presentation": { "group": "projekt", "panel": "dedicated" },
             "runOptions": { "runOn": "folderOpen" }
         }
     ]

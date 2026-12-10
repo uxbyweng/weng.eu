@@ -18,14 +18,14 @@ Last update: 20.11.2026
 
 ```bash
 bun install      # on Windows x64, if native tools fail to start: bun install --cpu=x64
-bun run dev      # → http://localhost:3000
+bun run dev      # → http://localhost:3018
 ```
 
 `bun run dev` (VS Code: `Shift + W`) is a single process that
 
-1. starts the PHP dev server on `127.0.0.1:8000` (`router.php`, `WENG_DEV=1`),
+1. starts the PHP dev server on `127.0.0.1:8018` (`router.php`, `WENG_DEV=1`),
 2. watches `src/` and rebuilds TypeScript, CSS and images on every change,
-3. runs a small proxy on `localhost:3000` that injects live reload:
+3. runs a small proxy on `localhost:3018` that injects live reload:
     - `.css` → stylesheet is swapped without a page reload
     - `.ts` / `.php` / `src/img/**` → full reload
 
@@ -33,7 +33,7 @@ bun run dev      # → http://localhost:3000
 
 | Command             | What it does                                                  |
 | ------------------- | ------------------------------------------------------------- |
-| `bun run dev`       | PHP server + watcher + live reload (http://localhost:3000)    |
+| `bun run dev`       | PHP server + watcher + live reload (http://localhost:3018)    |
 | `bun run build`     | Production build into `assets/dist/` (JS, CSS, images)        |
 | `bun run images`    | Only the image pipeline (`src/img` → `assets/dist/img`)       |
 | `bun run typecheck` | `tsc --noEmit` (strict)                                       |

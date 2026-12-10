@@ -1,3 +1,8 @@
 {
-    "task.allowAutomaticTasks": "on"
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#7a0000",
+        "titleBar.activeForeground": "#ffffff",
+        "titleBar.inactiveBackground": "#4d0000",
+        "titleBar.inactiveForeground": "#ffffffb3"
+    }
 }

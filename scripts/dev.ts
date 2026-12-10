@@ -1,12 +1,12 @@
 /**
  * Dev-Umgebung für weng.eu – ersetzt PHP-Task + Sass-Watcher + BrowserSync durch einen Prozess.
  *
- *   bun run dev   →   http://localhost:3000
+ *   bun run dev   →   http://localhost:3018
  *
  * Was passiert:
- *   1. PHP-Entwicklungsserver auf 127.0.0.1:8000 (router.php, WENG_DEV=1)
+ *   1. PHP-Entwicklungsserver auf 127.0.0.1:8018 (router.php, WENG_DEV=1)
  *   2. Watcher baut bei Änderungen in src/ neu (TS → JS, CSS → main.css, Bilder → assets/dist/img)
- *   3. Proxy auf :3000 leitet an PHP weiter, fügt in HTML-Seiten das Live-Reload-Skript ein
+ *   3. Proxy auf :3018 leitet an PHP weiter, fügt in HTML-Seiten das Live-Reload-Skript ein
  *      und schickt per Server-Sent-Events "reload" (JS/PHP) oder "css" (Stylesheet tauschen ohne Reload)
  */
 import { type FSWatcher, watch } from "node:fs";
@@ -15,8 +15,9 @@ import { buildCss, buildJs, type Manifest, writeManifest } from "./build";
 import { buildImages } from "./images";
 
 const ROOT = join(import.meta.dir, "..");
-const PHP_PORT = 8000;
-const PROXY_PORT = 3000;
+// Feste Ports pro Projekt (weng.eu = 3018, weitere Projekte zählen hoch), damit mehrere Dev-Server parallel laufen.
+const PHP_PORT = 8018;
+const PROXY_PORT = 3018;
 const PHP_ORIGIN = `http://127.0.0.1:${PHP_PORT}`;
 
 // ---------------------------------------------------------------- Build
@@ -100,7 +101,7 @@ const server = Bun.serve({
             redirect: "manual",
         }).catch(() => null);
 
-        if (!upstream) return new Response("PHP-Server nicht erreichbar (127.0.0.1:8000)", { status: 502 });
+        if (!upstream) return new Response(`PHP-Server nicht erreichbar (${PHP_ORIGIN})`, { status: 502 });
 
         const out = new Headers(upstream.headers);
         out.delete("content-length");

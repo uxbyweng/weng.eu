@@ -41,6 +41,10 @@ RewriteRule ^en/(.*)$ /$1 [L]
 # === GESCHÜTZTE DATEIEN ===
 # Punkt-Dateien (.env, .git, .htaccess, .deployignore …) und typische Datei-Endungen für Konfiguration/Daten nie ausliefern.
 # Der Ordner includes/ ist zusätzlich über includes/.htaccess gesperrt.
+# Projektnotizen (CLAUDE.md, STATUS.md) liegen als Sicherung auf dem Server, sind aber nicht abrufbar.
+<FilesMatch "^(CLAUDE|STATUS)\.md$">
+  Require all denied
+</FilesMatch>
 <FilesMatch "^\.|\.(env|sql|sqlite3?|db|bak|log|ini|lock|ya?ml)$">
   <IfModule mod_authz_core.c>
     Require all denied

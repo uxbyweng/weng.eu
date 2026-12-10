@@ -1,5 +1,5 @@
 <?php
-// --- router.php (für php -S 127.0.0.1:8000 -t . router.php) ---
+// --- router.php (für php -S 127.0.0.1:8018 -t . router.php) ---
 
 // DEV-Flag setzen (optional)
 $_SERVER['WENG_DEV'] = $_SERVER['WENG_DEV'] ?? getenv('WENG_DEV') ?? '1';

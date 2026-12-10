@@ -29,8 +29,8 @@ _psd/
 docs/
 test/
 README.md
-CLAUDE.md
-STATUS.md
+# CLAUDE.md und STATUS.md stehen bewusst nicht hier: Sie dürfen als Sicherung auf den Server (live per .htaccess gesperrt).
+# Da sie git-ignoriert sind, fehlen sie im CI-Checkout. Hochladen von Hand per VS-Code-SFTP (Rechtsklick → Upload File).
 yolo.txt
 _deploy/
 
