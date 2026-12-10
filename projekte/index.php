@@ -34,7 +34,7 @@ $projects = [
         'link' => $link('/projekte/pangolin-doxx/', 'projects.view', 'projects.pd.name'),
     ],
     [
-        'img' => project_screen('lisa/screen-lisa-starsteite', t('project.lisa.alt'), 'lisa-yashodhara-haller.de'),
+        'img' => project_screen('lisa/screen-lisa-startseite', t('project.lisa.alt'), 'lisa-yashodhara-haller.de'),
         'meta' => e(t('project.lisa.year')) . ' · ' . e(t('project.lisa.role')),
         'name' => t('project.lisa.name'),
         'text' => e(t('project.lisa.text')),

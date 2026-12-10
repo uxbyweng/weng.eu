@@ -66,7 +66,7 @@ return [
   'bsv.detail.caption' => 'Detail page with description and location map',
   'bsv.fullscreen.alt' => 'A work in full-screen view: close-up of a blue character graffiti on a brick wall',
   'bsv.fullscreen.caption' => 'Full-screen view of a work',
-  'bsv.m.home.alt' => 'Home page on a smartphone, captured during a cross-fade: the headline “Discover Urban Artworks” in front of the astronaut mural, below it the button to the map and the start of “Newest Artworks”',
+  'bsv.m.home.alt' => 'Home page on a smartphone: the headline “Explore Street Art in Berlin” in front of a mural of a comic character, below it the button “Start exploring” and the start of “Newest Artworks”',
   'bsv.m.home.caption' => 'Home page on a smartphone',
   'bsv.m.map.alt' => 'Map on a smartphone: section with markers and artist names, zoom buttons and a button for the own location at the bottom right',
   'bsv.m.map.caption' => 'Map on a smartphone',

@@ -23,7 +23,7 @@ $replace = [
 $examples = [
     ['pk',     'park-klinik/screen-park-klinik-home',           '/projekte/park-klinik/', 'park-klinik-birkenwerder.de'],
     ['pd',     'pangolin-doxx/screen-startseite-pangolin-doxx', '/projekte/pangolin-doxx/', 'pangolin-doxx.com'],
-    ['lisa',   'lisa/screen-lisa-starsteite',                   '/projekte/lisa/', 'lisa-yashodhara-haller.de'],
+    ['lisa',   'lisa/screen-lisa-startseite',                   '/projekte/lisa/', 'lisa-yashodhara-haller.de'],
     ['strato', 'strato/screen-strato-home-2024',                '/projekte/strato/', 'strato.de'],
 ];
 ?>
@@ -46,7 +46,7 @@ $examples = [
                     <p class="easy-hero__link"><a class="more-link" href="<?= e(url('/')) ?>"><?= e(t('easy.normal')) ?> <?= chevron_icon() ?></a></p>
                 </div>
                 <figure class="about-hero__figure">
-                    <?= img_picture('home/weng_profile', t('easy.portrait.alt'), ['sizes' => '(max-width: 460px) 100vw, 460px', 'lazy' => false, 'priority' => 'high']) ?>
+                    <?= img_picture('about/weng_profile', t('easy.portrait.alt'), ['sizes' => '(max-width: 460px) 100vw, 460px', 'lazy' => false, 'priority' => 'high']) ?>
                 </figure>
             </div>
         </section>

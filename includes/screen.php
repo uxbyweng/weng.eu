@@ -13,7 +13,7 @@ declare(strict_types=1);
  * width/height kommen aus dem Manifest. Der Screenshot liegt dafür als Original in src/img/ (PNG oder JPG, ohne Browserrahmen).
  *
  * Beispiel:
- *   echo screen_frame('projects/lisa/screen-lisa-starsteite', 'Startseite mit Porträt und Einleitung', [
+ *   echo screen_frame('projects/lisa/screen-lisa-startseite', 'Startseite mit Porträt und Einleitung', [
  *       'url'     => 'lisa-yashodhara-haller.de',
  *       'caption' => 'Startseite, Desktop',
  *   ]);
@@ -23,7 +23,7 @@ require_once __DIR__ . '/helpers.php';
 
 if (!function_exists('screen_frame')) {
   /**
-   * @param string $key Bildschlüssel: Pfad ab src/img ohne Endung, z. B. 'projects/lisa/screen-lisa-starsteite'
+   * @param string $key Bildschlüssel: Pfad ab src/img ohne Endung, z. B. 'projects/lisa/screen-lisa-startseite'
    * @param string $alt Alternativtext ('' nur, wenn ein umgebender Link den Namen trägt, siehe href/label)
    * @param array{
    *   variant?: 'desktop'|'mobile',

@@ -66,7 +66,7 @@ return [
   'bsv.detail.caption' => 'Detailseite mit Beschreibung und Standortkarte',
   'bsv.fullscreen.alt' => 'Ein Werk in der Vollbildansicht: Nahaufnahme eines blauen Figuren-Graffitis auf einer Ziegelwand',
   'bsv.fullscreen.caption' => 'Vollbildansicht eines Werks',
-  'bsv.m.home.alt' => 'Startseite auf dem Smartphone, aufgenommen während einer Überblendung: Überschrift „Discover Urban Artworks“ vor dem Astronauten-Wandbild, darunter der Button zur Karte und der Anfang von „Newest Artworks“',
+  'bsv.m.home.alt' => 'Startseite auf dem Smartphone: Überschrift „Explore Street Art in Berlin“ vor einem Wandbild mit einer Comicfigur, darunter der Button „Start exploring“ und der Anfang von „Newest Artworks“',
   'bsv.m.home.caption' => 'Startseite auf dem Smartphone',
   'bsv.m.map.alt' => 'Karte auf dem Smartphone: Ausschnitt mit Markierungen und Künstlernamen, rechts unten Zoom-Knöpfe und ein Knopf für den eigenen Standort',
   'bsv.m.map.caption' => 'Karte auf dem Smartphone',

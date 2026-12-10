@@ -11,7 +11,7 @@ $site = ['url' => 'lisa-yashodhara-haller.de'];
 $meta = [
     'title'    => t('lisa.meta.title'),
     'desc'     => t('lisa.meta.desc'),
-    'og_image' => img_url($img . 'screen-lisa-starsteite', '.jpg'),
+    'og_image' => img_url($img . 'screen-lisa-startseite', '.jpg'),
 ];
 $cspNonce = $_SERVER['CSP_NONCE'] ?? null;
 echo render_head($meta, $cspNonce);
@@ -25,7 +25,7 @@ echo render_head($meta, $cspNonce);
 
         <article aria-labelledby="case-title">
             <?php
-            $shot = ['dir' => $img, 'base' => 'screen-lisa-starsteite', 'alt' => t('lisa.shot.alt'), 'caption' => t('lisa.shot.caption'), 'frame' => $site];
+            $shot = ['dir' => $img, 'base' => 'screen-lisa-startseite', 'alt' => t('lisa.shot.alt'), 'caption' => t('lisa.shot.caption'), 'frame' => $site];
             case_head(t('lisa.eyebrow'), t('lisa.title'), t('lisa.lead'), [
                 [t('lisa.facts.period'), e(t('lisa.facts.period.v'))],
                 [t('lisa.facts.role'), e(t('lisa.facts.role.v'))],

@@ -87,7 +87,7 @@ $clients = [
                     <article class="project-card">
                         <h3><?= e(t('project.lisa.name')) ?></h3>
                         <a class="project-media-link" href="<?= e(url('/projekte/lisa/')) ?>" tabindex="-1" aria-hidden="true">
-                            <?= project_screen('lisa/screen-lisa-starsteite', t('project.lisa.alt'), 'lisa-yashodhara-haller.de') ?>
+                            <?= project_screen('lisa/screen-lisa-startseite', t('project.lisa.alt'), 'lisa-yashodhara-haller.de') ?>
                         </a>
                         <p class="project-meta"><?= e(t('project.lisa.kind')) ?> · <?= e(t('project.lisa.year')) ?> · <?= e(t('project.lisa.role')) ?></p>
                         <p><?= e(t('project.lisa.text')) ?></p>

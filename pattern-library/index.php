@@ -32,6 +32,33 @@ $swatches = [
     ['--color-input-line', $tr('Eingabe-Rand', 'Input border'), $tr('Ränder von Formularfeldern', 'Form field borders')],
 ];
 
+// Inhaltsverzeichnis: [ID der h2, Titel] in Seitenreihenfolge
+$toc = [
+    ['pl-colors', $tr('Farben', 'Colours')],
+    ['pl-type', $tr('Typografie', 'Typography')],
+    ['pl-buttons', 'Buttons'],
+    ['pl-chips', $tr('Chips und Badges', 'Chips and badges')],
+    ['pl-cards', $tr('Karten', 'Cards')],
+    ['pl-forms', $tr('Formularfelder', 'Form fields')],
+    ['pl-blocks', $tr('Bausteine der Projektseiten', 'Building blocks of the project pages')],
+    ['pl-screens', 'Screens'],
+    ['pl-icons', 'Icons'],
+    ['pl-radius', $tr('Radien', 'Radii')],
+];
+
+// Codebeispiel für die Screen-Komponente (wird escaped ausgegeben)
+$screenCode = <<<'PHP'
+<?= screen_frame('projects/lisa/screen-lisa-startseite', $alt, [
+    'url'     => 'lisa-yashodhara-haller.de',
+    'caption' => 'Desktop',
+]) ?>
+
+<?= screen_frame('projects/berlin-street-view/screen-berlin-street-view-mobile-home', $alt, [
+    'variant' => 'mobile',
+    'caption' => 'Mobil',
+]) ?>
+PHP;
+
 $icons = ['gauge', 'grid', 'sliders', 'languages', 'monitor', 'smartphone', 'eye', 'search', 'calendar', 'cart', 'map-pin', 'upload', 'lock', 'image', 'database', 'shield', 'pencil', 'pen-tool', 'book-open', 'type', 'zap'];
 ?>
 
@@ -46,6 +73,14 @@ $icons = ['gauge', 'grid', 'sliders', 'languages', 'monitor', 'smartphone', 'eye
                 <p class="eyebrow">Pattern Library</p>
                 <h1 id="pl-title"><?= e($tr('Bausteine dieser Website', 'Building blocks of this website')) ?></h1>
                 <p class="lead"><?= e($tr('Farben, Schrift und Komponenten des Designs, gezeigt mit den echten Klassen. Umschalten auf den dunklen Modus (Symbol oben rechts) zeigt, wie sich die Farben ändern.', 'Colours, type and components of the design, shown with the real classes. Switching to dark mode (icon at the top right) shows how the colours change.')) ?></p>
+                <nav class="pl-toc" aria-labelledby="pl-toc-title">
+                    <p class="pl-label" id="pl-toc-title"><?= e($tr('Inhalt', 'Contents')) ?></p>
+                    <ol>
+                        <?php foreach ($toc as [$id, $label]): ?>
+                            <li><a href="#<?= e($id) ?>"><?= e($label) ?></a></li>
+                        <?php endforeach; ?>
+                    </ol>
+                </nav>
             </div>
         </header>
 
@@ -193,8 +228,34 @@ $icons = ['gauge', 'grid', 'sliders', 'languages', 'monitor', 'smartphone', 'eye
             </figure>
         </section>
 
+        <!-- Screens: gezeichneter Browser- und Handyrahmen (includes/screen.php) -->
+        <section class="section section--surface pl-section" aria-labelledby="pl-screens">
+            <div class="wrap">
+                <h2 id="pl-screens">Screens</h2>
+                <p class="pl-intro"><?= e($tr('Reine Screenshots ohne Browser-UI bekommen einen gezeichneten Rahmen: Browserfenster oder Smartphone. Der Rahmen ist Deko (aria-hidden), lesbar sind nur Alt-Text und Bildunterschrift.', 'Plain screenshots without browser UI get a drawn frame: a browser window or a smartphone. The frame is decoration (aria-hidden); only the alt text and the caption are read out.')) ?></p>
+                <div class="pl-demo pl-demo--block">
+                    <div class="pl-screens">
+                        <?= screen_frame('projects/lisa/screen-lisa-startseite', t('project.lisa.alt'), [
+                            'url'     => 'lisa-yashodhara-haller.de',
+                            'caption' => $tr('Desktop: Browserfenster mit Adressleiste', 'Desktop: browser window with address bar'),
+                            'sizes'   => '(min-width: 800px) 60vw, 100vw',
+                        ]) ?>
+                        <?= screen_frame('projects/berlin-street-view/screen-berlin-street-view-mobile-home', t('bsv.m.home.alt'), [
+                            'variant' => 'mobile',
+                            'caption' => $tr('Mobil: Smartphone', 'Mobile: smartphone'),
+                            'sizes'   => '(min-width: 800px) 220px, 320px',
+                        ]) ?>
+                    </div>
+                </div>
+                <p class="pl-code"><span class="pl-tag">screen_frame()</span> <span class="pl-tag">project_screen()</span> <span class="pl-tag">.screen--desktop</span> <span class="pl-tag">.screen--mobile</span> <span class="pl-tag">.screen--crop</span> <span class="pl-tag">case_head(…, ['frame' => …])</span></p>
+
+                <p class="pl-label"><?= e($tr('Code', 'Code')) ?></p>
+                <pre class="pl-pre" tabindex="0" role="region" aria-label="<?= e($tr('Codebeispiel Screen-Komponente', 'Code example screen component')) ?>"><code><?= e($screenCode) ?></code></pre>
+            </div>
+        </section>
+
         <!-- Icons -->
-        <section class="section section--surface pl-section" aria-labelledby="pl-icons">
+        <section class="section pl-section" aria-labelledby="pl-icons">
             <div class="wrap">
                 <h2 id="pl-icons">Icons</h2>
                 <p class="pl-intro"><?= e($tr('Linien-Icons im 24er Raster, eingebettet als SVG (case_icon()). Dazu die Pfeile chevron_icon() und ext_icon().', 'Line icons on a 24 px grid, embedded as SVG (case_icon()). Plus the arrows chevron_icon() and ext_icon().')) ?></p>
@@ -207,7 +268,7 @@ $icons = ['gauge', 'grid', 'sliders', 'languages', 'monitor', 'smartphone', 'eye
         </section>
 
         <!-- Abstände und Radien -->
-        <section class="section pl-section" aria-labelledby="pl-radius">
+        <section class="section section--surface pl-section" aria-labelledby="pl-radius">
             <div class="wrap">
                 <h2 id="pl-radius"><?= e($tr('Radien', 'Radii')) ?></h2>
                 <div class="pl-spacing">

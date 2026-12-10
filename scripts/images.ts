@@ -47,7 +47,7 @@ const RULES: Rule[] = [
     { match: /^home\/weng_square_480$/, widths: [320], fallback: false },
     { match: /^service\//, widths: [320], fallback: false },
     { match: /^home\/weng_profile_square$/, widths: [320, 480, 640], fallback: false },
-    { match: /^home\/weng_profile$/, widths: [520], fallback: false },
+    { match: /^about\/weng_profile$/, widths: [520], fallback: false },
     { match: /^contact\//, widths: [250] },
     // Kundenlogos: Anzeigegröße × 2, damit sie nicht größer geladen werden als nötig
     { match: /^clients\/pitayo$/, max: 160 },
