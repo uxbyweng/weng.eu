@@ -7,7 +7,18 @@
             "command": "bun run dev",
             "isBackground": true,
             "problemMatcher": [],
-            "detail": "PHP-Server + TS/Sass-Watcher + Live-Reload auf http://localhost:3000"
+            "detail": "PHP-Server + TS-Watcher + Live-Reload auf http://localhost:3000",
+            "presentation": { "group": "projekt", "panel": "dedicated" },
+            "runOptions": { "runOn": "folderOpen" }
+        },
+        {
+            "label": "Claude",
+            "type": "shell",
+            "command": "claude",
+            "problemMatcher": [],
+            "detail": "Claude Code im Projektordner",
+            "presentation": { "group": "projekt", "panel": "dedicated", "focus": true },
+            "runOptions": { "runOn": "folderOpen" }
         }
     ]
 }

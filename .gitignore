@@ -38,8 +38,9 @@ config/*local*.php
 # Bun-Build-Output (wird in der CI gebaut und deployt)
 assets/dist/
 
-# Lokale Claude-Code-Anweisungen
+# Lokale Claude-Code-Anweisungen und Projektstand
 CLAUDE.md
+STATUS.md
 
 # Nur lokal: Design-Unterlagen und Experimente
 docs/

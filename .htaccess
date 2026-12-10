@@ -17,6 +17,11 @@ RewriteRule ^ https://weng.eu%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.weng\.eu$ [NC]
 RewriteRule ^ https://weng.eu%{REQUEST_URI} [R=301,L]
 
+# === GESPERRTE ORDNER ===
+# Backup-Ordner auf dem Server (nicht im Repo): nie ausliefern, auch nicht über /en/.
+# 404 statt 403, damit von außen nicht erkennbar ist, dass der Ordner existiert.
+RewriteRule ^(en/)?___bac_(/|$) - [R=404,L]
+
 # === ALTE ADRESSEN ===
 # Die frühere Kontakt-Altseite /about/ gibt es nicht mehr.
 RewriteRule ^en/about/?$ /en/kontakt/ [R=301,L]
