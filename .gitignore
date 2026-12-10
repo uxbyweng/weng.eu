@@ -11,6 +11,7 @@ assets/css/
 assets/css/*.map
 
 # Design / Binärdaten (nicht ins Code-Repo)
+_psd/
 *.psd
 *.ai
 *.sketch
