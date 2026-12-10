@@ -35,7 +35,7 @@ $examples = [
         <?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/breadcrumb.php'; ?>
 
         <!-- Hero: Text + Foto (Aufbau wie bei "Über mich") -->
-        <section class="about-hero" aria-labelledby="easy-title">
+        <section class="about-hero about-hero--square" aria-labelledby="easy-title">
             <div class="wrap about-hero__inner">
                 <div class="about-hero__text">
                     <p class="eyebrow"><?= e(t('easy.eyebrow')) ?></p>
@@ -46,7 +46,7 @@ $examples = [
                     <p class="easy-hero__link"><a class="more-link" href="<?= e(url('/')) ?>"><?= e(t('easy.normal')) ?> <?= chevron_icon() ?></a></p>
                 </div>
                 <figure class="about-hero__figure">
-                    <?= img_picture('about/weng_profile', t('easy.portrait.alt'), ['sizes' => '(max-width: 460px) 100vw, 460px', 'lazy' => false, 'priority' => 'high']) ?>
+                    <?= img_picture('home/weng_profile_square', t('easy.portrait.alt'), ['sizes' => '(max-width: 899px) 250px, 320px', 'lazy' => false, 'priority' => 'high']) ?>
                 </figure>
             </div>
         </section>

@@ -56,8 +56,7 @@
     }
 }
 
-/* Über mich: Porträt wie auf der Startseite (quadratisch, mobil 250 px, ab 900 px 320 px, oben bündig).
-   Einfache Sprache bleibt beim großen Hochformat 4 : 5. */
+/* Über mich und Einfache Sprache: Porträt wie auf der Startseite (quadratisch, mobil 250 px, ab 900 px 320 px, oben bündig). */
 .about-hero--square .about-hero__figure {
     max-width: 250px;
 
