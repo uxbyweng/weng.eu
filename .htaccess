@@ -18,9 +18,12 @@ RewriteCond %{HTTP_HOST} ^www\.weng\.eu$ [NC]
 RewriteRule ^ https://weng.eu%{REQUEST_URI} [R=301,L]
 
 # === GESPERRTE ORDNER ===
-# Backup-Ordner auf dem Server (nicht im Repo): nie ausliefern, auch nicht über /en/.
-# 404 statt 403, damit von außen nicht erkennbar ist, dass der Ordner existiert.
-RewriteRule ^(en/)?___bac_(/|$) - [R=404,L]
+# Ordner im Web-Verzeichnis, deren Name mit "_" beginnt (Backups, Rohmaterial), nie ausliefern, auch nicht über /en/.
+# Absichtlich kein RewriteRule: Ein Unterordner mit eigener .htaccess ("RewriteEngine On") hebt die Rewrite-Regeln
+# von hier auf. <If> mit "Require" greift dagegen vor PHP und Rewrite und lässt sich von Unterordnern nicht aushebeln.
+<If "%{REQUEST_URI} =~ m#^/(en/)?_#">
+  Require all denied
+</If>
 
 # === ALTE ADRESSEN ===
 # Die frühere Kontakt-Altseite /about/ gibt es nicht mehr.
