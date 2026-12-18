@@ -15,11 +15,11 @@ $mail = '<a href="mailto:' . e(SITE_EMAIL) . '">' . e(SITE_EMAIL) . '</a>';
 $logoLink = '<a href="https://teenck.design/" target="_blank" rel="noopener noreferrer">Till Teenck' . new_window_hint() . '</a>';
 
 $address = [
-    e(t('imprint.name')),
-    e(t('imprint.trade')),
-    e(t('imprint.street')),
-    e(t('imprint.city')),
-    e(t('imprint.country')),
+    sans_ai(t('imprint.name')),
+    sans_ai(t('imprint.trade')),
+    sans_ai(t('imprint.street')),
+    sans_ai(t('imprint.city')),
+    sans_ai(t('imprint.country')),
 ];
 ?>
 

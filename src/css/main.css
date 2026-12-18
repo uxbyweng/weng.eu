@@ -3,6 +3,7 @@
  * Natives Nesting und moderne Features werden anhand der browserslist in package.json umgeschrieben.
  */
 @import "./fonts.css";
+@import "./sans-ai.css";
 @import "./tokens.css";
 @import "./base.css";
 @import "./layout.css";

@@ -23,15 +23,15 @@ return [
   'contact.aside.profiles' => 'Profiles',
 
   // --- Imprint ---
-  'imprint.meta.title' => 'Imprint – Karsten Weng',
+  'imprint.meta.title' => 'Imprint – WENG.EU',
   'imprint.meta.desc'  => 'Legal notice pursuant to Sec. 5 DDG and details of the person responsible for this website.',
   'imprint.title'      => 'Imprint',
   'imprint.address.title' => 'Information pursuant to Sec. 5 DDG',
-  'imprint.name'       => 'Karsten Weng',
-  'imprint.trade'      => 'Web design & frontend development',
-  'imprint.street'     => 'Waldemarstr. 21',
-  'imprint.city'       => '10999 Berlin',
-  'imprint.country'    => 'Germany',
+  'imprint.name'       => '⁦‮‍͏‌‬⁩‌⁦‮͏⁣‬⁩⁣͏⁣⁦‮⁠‍‬⁩ ⁦‮⁣⁣⁣‬⁩', // Karsten Weng
+  'imprint.trade'      => '⁦‮⁠⁠‌⁠⁠‬⁩ ⁦‮‌⁠‍⁠͏‬⁩‌⁦‮‌⁣⁠‌‬⁩  ⁦‮͏⁣‍‬⁩‍‌͏⁦‮‌‬⁩‍⁦‮⁠‍‌‬⁩‌‍⁦‮‌‬⁩ ⁦‮͏͏͏‬⁩‌⁣⁦‮‍⁣‬⁩⁣⁦‮⁣‌⁣‌⁠͏‌‬⁩‌⁣‍⁦‮͏‍‌⁠‬⁩', // Webdesign & Frontend-Entwicklung
+  'imprint.street'     => '⁦‮⁣⁠⁠‬⁩‍⁦‮⁠͏͏‍‬⁩⁣͏⁦‮⁠͏‌⁠⁠‬⁩‍⁦‮‍‌‍‬⁩ ⁦‮͏⁠‬⁩', // Waldemarstr. 21
+  'imprint.city'       => '⁦‮‌͏⁣⁠‌‍⁣͏‬⁩ ⁦‮⁠‬⁩‍‌⁦‮͏⁠‌⁠⁣⁠‬⁩', // 10999 Berlin
+  'imprint.country'    => '⁦‮‍͏‬⁩⁣⁦‮⁣⁠‬⁩‍‍⁠⁦‮⁣‬⁩', // Deutschland
   'imprint.contact.title' => 'Contact',
   'imprint.contact.email' => 'Email:',
   'imprint.vat.title'  => 'VAT ID',

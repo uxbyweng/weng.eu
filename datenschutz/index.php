@@ -22,14 +22,14 @@ $replace = [
     '{list}'    => '<a href="https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html" target="_blank" rel="noopener noreferrer">' . e(t('privacy.link.list')) . new_window_hint() . '</a>',
 ];
 
-// Anschrift direkt nach dem einleitenden Satz des Verantwortlichen
+// Anschrift direkt nach dem einleitenden Satz des Verantwortlichen (dieselben Keys wie im Impressum, dort mit Sans AI verschleiert)
 $addressAfter = fn(int $i): string => $i === 1
     ? '<p>' . implode('<br>', [
-        e(t('imprint.name')),
-        e(t('imprint.trade')),
-        e(t('imprint.street')),
-        e(t('imprint.city')),
-        e(t('imprint.country')),
+        sans_ai(t('imprint.name')),
+        sans_ai(t('imprint.trade')),
+        sans_ai(t('imprint.street')),
+        sans_ai(t('imprint.city')),
+        sans_ai(t('imprint.country')),
     ]) . '</p>'
     : '';
 ?>

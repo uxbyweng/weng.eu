@@ -12,6 +12,14 @@ require_once __DIR__ . '/seo.php';
  */
 function e(string $s): string { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
 
+/**
+ * sans_ai($text)
+ * Mit Sans AI verschleierten Text ausgeben (Schrift + Klasse: src/css/sans-ai.css). $text ist die Ausgabe von „Copy text only“.
+ * Achtung: Screenreader, Suchmaschinen und Kopieren sehen nur Zeichensalat. Nicht für Überschriften, Links, Formulare oder Pflichtangaben ohne Alternative.
+ * Beispiel: <?= sans_ai(t('imprint.street')) ?>
+ */
+function sans_ai(string $text): string { return '<span class="sans-ai">' . e($text) . '</span>'; }
+
 /** Chevron-Pfeil nach rechts hinter dem Text eines Links („Projekt ansehen“). Dekorativ (aria-hidden); gleiche Form wie die Pfeile des Sliders. */
 function chevron_icon(): string {
   return '<svg class="chevron-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>';

@@ -23,16 +23,16 @@ return [
   'contact.aside.profiles' => 'Profile',
 
   // --- Impressum ---
-  'imprint.meta.title' => 'Impressum – Karsten Weng',
+  'imprint.meta.title' => 'Impressum – WENG.EU',
   'imprint.meta.desc'  => 'Anbieterkennzeichnung nach § 5 DDG und Angaben zum Verantwortlichen für diese Website.',
   'imprint.title'      => 'Impressum',
   'imprint.address.title' => 'Angaben gemäß § 5 DDG',
-  'imprint.name'       => 'Karsten Weng',
-  'imprint.trade'      => 'Webdesign & Frontend-Entwicklung',
-  'imprint.street'     => 'Waldemarstr. 21',
-  'imprint.city'       => '10999 Berlin',
-  'imprint.country'    => 'Deutschland',
-  'imprint.contact.title' => 'Kontakt',
+  'imprint.name'       => '⁦‮‍͏‌‬⁩‌⁦‮͏⁣‬⁩⁣͏⁣⁦‮⁠‍‬⁩ ⁦‮⁣⁣⁣‬⁩', // Karsten Weng
+  'imprint.trade'      => '⁦‮‌⁠‍⁠⁣‍‌⁣‬⁩͏⁣⁦‮͏⁣‬⁩‌⁣⁦‮⁣⁠‬⁩  ⁦‮‌͏⁠⁣⁣‌⁠‬⁩⁠⁣⁠⁦‮⁠‬⁩‌⁦‮⁣‌‌⁠‍͏‬⁩⁣‌‌⁦‮⁣͏‌⁣⁣‬⁩⁠⁦‮⁣⁣‍‬⁩‌‍‌⁦‮‌‍⁠‌‍‬⁩⁠͏⁦‮⁣‬⁩', // Webdesign & Frontend-Entwicklung
+  'imprint.street'     => '⁦‮⁣⁠⁠‬⁩‍⁦‮⁠͏͏‍‬⁩⁣͏⁦‮⁠͏‌⁠⁠‬⁩‍⁦‮‍‌‍‬⁩ ⁦‮͏⁠‬⁩', // Waldemarstr. 21
+  'imprint.city'       => '⁦‮‌͏⁣⁠‌‍⁣͏‬⁩ ⁦‮⁠‬⁩‍‌⁦‮͏⁠‌⁠⁣⁠‬⁩', // 10999 Berlin
+  'imprint.country'    => '⁦‮͏‬⁩⁠⁣⁣⁦‮⁣‬⁩‍⁣⁦‮‌‍‬⁩‍⁦‮⁣⁣͏⁠⁠⁣‍⁠⁣‬⁩', // Deutschland
+  'imprint.contact.title' => 'Kontakt', 
   'imprint.contact.email' => 'E-Mail:',
   'imprint.vat.title'  => 'Umsatzsteuer-ID',
   'imprint.vat.text'   => 'Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE418166191',

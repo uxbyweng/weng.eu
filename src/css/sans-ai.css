@@ -1,0 +1,24 @@
+/*
+ * Sans AI: verschleierter Text, lesbar nur mit dieser Schrift (Glyphen umgeschlüsselt, Text besteht aus Steuer- und PUA-Zeichen).
+ * Texte in Sans AI mit demselben Font-Key erzeugen („Copy text only“), ausgeben mit sans_ai() aus includes/helpers.php.
+ * Neuer Key = neue Schrift: Datei in assets/vendor/sans-ai/ ersetzen und alle verschleierten Texte neu erzeugen.
+ * Der Browser lädt die Schrift nur auf Seiten, die .sans-ai tatsächlich verwenden.
+ */
+@font-face {
+    font-family: "Sans AI Weng";
+    font-weight: normal;
+    font-style: normal;
+    /* block statt swap: ohne die Schrift wären nur Kästchen zu sehen, also lieber kurz unsichtbar */
+    font-display: block;
+    src: url("/assets/vendor/sans-ai/SansAIE66CE90D47E7FE10.ttf") format("truetype");
+}
+
+.sans-ai {
+    font-family: "Sans AI Weng", monospace;
+    font-weight: normal;
+    font-style: normal;
+    white-space: pre-wrap;
+    /* Der Text enthält Bidi-Steuerzeichen (LRI, RLO …): Richtung festhalten und nach außen isolieren */
+    direction: ltr;
+    unicode-bidi: isolate;
+}
