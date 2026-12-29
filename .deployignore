@@ -63,3 +63,6 @@ projekte/*/*.docx
 
 # Mira-Beau: Roh-Screenshot (Kopie liegt in assets/img/projects/mira-beau/)
 projekte/mira-beau/image.png
+
+# Sans AI: Font-Key niemals hochladen
+assets/vendor/sans-ai/key.txt

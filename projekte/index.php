@@ -15,7 +15,7 @@ $link = fn(string $href, string $labelKey, string $nameKey): string =>
     '<a class="project-link" href="' . e(url($href)) . '">' . e(t($labelKey)) .
     '<span class="visually-hidden">: ' . e(t($nameKey)) . '</span> ' . chevron_icon() . '</a>';
 
-// Reihenfolge: laufende Kunden zuerst (Park-Klinik seit 2017, Pangolin seit 2015), dann Haller, STRATO, Berlin Street View.
+// Reihenfolge: laufende Kunden zuerst (Park-Klinik seit 2017, Hausarztpraxis Mengel 2026, Pangolin seit 2015), dann Haller, STRATO, Berlin Street View.
 $projects = [
     [
         'img' => project_screen('park-klinik/screen-park-klinik-home', t('project.pk.alt'), 'park-klinik-birkenwerder.de', false),
@@ -24,6 +24,14 @@ $projects = [
         'text' => e(t('projects.pk.text')),
         'href' => '/projekte/park-klinik/',
         'link' => $link('/projekte/park-klinik/', 'project.read', 'project.pk.name'),
+    ],
+    [
+        'img' => project_screen('hausarztpraxis-mengel/screen-startseite-hausarztpraxis-mengel', t('projects.hp.alt'), 'hausarztpraxis-rosslau.de', false),
+        'meta' => e(t('projects.hp.meta')),
+        'name' => t('projects.hp.name'),
+        'text' => e(t('projects.hp.text')),
+        'href' => '/projekte/hausarztpraxis-mengel/',
+        'link' => $link('/projekte/hausarztpraxis-mengel/', 'project.read', 'projects.hp.name'),
     ],
     [
         'img' => project_screen('pangolin-doxx/screen-startseite-pangolin-doxx', t('projects.pd.alt'), 'pangolin-doxx.com', false),

@@ -67,6 +67,9 @@ const RULES: Rule[] = [
     { match: /^projects\/park-klinik\/screen-startseite-mobile/, max: 600, jpg: true },
     { match: /^projects\/park-klinik\//, widths: [600, 700, 900], jpg: true },
     // Fallback immer JPG: Die Seite verweist für og:image auf .jpg, egal ob die Quelle (Dummy) PNG oder später JPG ist
+    // Handy-Screenshots höchstens 600 px; JPG-Fallback, weil og:image auf .jpg verweist
+    { match: /^projects\/hausarztpraxis-mengel\/screen-.*-mobile-/, max: 600, jpg: true },
+    { match: /^projects\/hausarztpraxis-mengel\//, widths: [600, 700, 900], jpg: true },
     { match: /^projects\/architekturbuero\//, widths: [600, 700, 900], jpg: true },
     { match: /^projects\/berlin-street-view\/berlin-street-view-mobile/, max: 600 },
     { match: /^projects\/berlin-street-view\/screen-berlin-street-view-mobile-/, max: 600, jpg: true },

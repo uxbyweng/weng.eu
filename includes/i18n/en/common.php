@@ -57,6 +57,7 @@ return [
   'crumb.strato'       => 'STRATO',
   'crumb.lisa'         => 'Prof. Dr. Lisa Y. Haller',
   'crumb.berlin-street-view' => 'Berlin Street View',
+  'crumb.hausarztpraxis-mengel' => 'Hausarztpraxis Mengel & Roggan',
   'crumb.pangolin-doxx'      => 'Pangolin Doxx Film',
   'crumb.circus-schatzinsel' => 'Circus Schatzinsel',
   'crumb.toma-multivision'   => 'Toma Multivision',

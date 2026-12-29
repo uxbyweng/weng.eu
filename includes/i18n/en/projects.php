@@ -12,6 +12,11 @@ return [
   'projects.pk.meta'  => 'Client since 2017 · Relaunch 2026 · Concept, design, development, maintenance',
   'projects.pk.text'  => 'Relaunch of the bilingual clinic website, from UX concept to implementation in PHP, SQLite and vanilla JavaScript.',
 
+  'projects.hp.name'  => 'Hausarztpraxis Mengel & Roggan',
+  'projects.hp.meta'  => 'Relaunch 2026 · Concept, design, development',
+  'projects.hp.text'  => 'Practice website in German and English, with an Easy Read page. Changed opening hours and public holidays automatically show up correctly everywhere.',
+  'projects.hp.alt'   => 'Home page of Hausarztpraxis Mengel & Roggan',
+
   'projects.strato.name' => 'STRATO (IONOS Group)',
   'projects.strato.meta' => '2005 – 2025 · Web design & frontend in the shop platform team',
   'projects.strato.text' => 'Responsive frontends and UI components for the shop platform of one of Europe’s largest hosting providers, with over two million customer contracts.',
